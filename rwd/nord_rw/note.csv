@@ -1,0 +1,1208 @@
+note_id,person_id,note_date,note_datetime,note_type_concept_id,note_class_concept_id,note_title,note_text,encoding_concept_id,language_concept_id,provider_id,visit_occurrence_id,visit_detail_id,note_source_value,note_event_id,note_event_field_concept_id
+1,1,2026-02-02,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 02/02/2026
+
+Re: Mr Declan McAleese   DOB 14/03/1961   NHS No. 999 123 4567
+
+Dear Dr Morrow,
+
+I reviewed Mr McAleese following discussion at the neuro-oncology MDT on
+02/02/2026. He presented with progressive disease 7 months after completing
+chemoradiotherapy. Pathology from the original resection confirmed
+glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC). MGMT promoter
+methylated (41% by pyrosequencing). KPS 80. He is on dexamethasone 4 mg daily.
+
+We discussed lomustine 110 mg/m2 every six weeks and he wishes to proceed.
+
+Yours sincerely,
+Dr A. Quigley, Consultant Medical Oncologist",2000000044,2000000045,,,,abstraction set v2,,
+2,3,2021-06-01,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 01/06/2021
+
+Re: NORD-RW ref NRW-10003 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+3,4,2022-01-28,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 28/01/2022
+
+Re: NORD-RW ref NRW-10004 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+4,5,2023-01-06,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 06/01/2023
+
+Re: NORD-RW ref NRW-10005 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (42% by pyrosequencing). KPS 70.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+5,9,2023-05-05,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 05/05/2023
+
+Re: NORD-RW ref NRW-10009 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (57% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+6,10,2023-10-24,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 24/10/2023
+
+Re: NORD-RW ref NRW-10010 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (23% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+7,19,2024-04-21,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 21/04/2024
+
+Re: NORD-RW ref NRW-10019 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 60.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+8,22,2024-08-25,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 25/08/2024
+
+Re: NORD-RW ref NRW-10022 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (1% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+9,23,2025-10-12,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 12/10/2025
+
+Re: NORD-RW ref NRW-10023 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (41% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+10,27,2025-02-08,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 08/02/2025
+
+Re: NORD-RW ref NRW-10027 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+11,29,2026-01-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 04/01/2026
+
+Re: NORD-RW ref NRW-10029 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 80.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+12,31,2024-06-03,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 03/06/2024
+
+Re: NORD-RW ref NRW-10031 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 90.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+13,32,2024-07-25,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 25/07/2024
+
+Re: NORD-RW ref NRW-10032 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (16% by pyrosequencing). KPS 60.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+14,33,2025-08-16,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 16/08/2025
+
+Re: NORD-RW ref NRW-10033 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (23% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+15,35,2021-12-05,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 05/12/2021
+
+Re: NORD-RW ref NRW-10035 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+16,40,2024-05-31,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 31/05/2024
+
+Re: NORD-RW ref NRW-10040 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+17,44,2023-11-26,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 26/11/2023
+
+Re: NORD-RW ref NRW-10044 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (15% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+18,53,2023-08-20,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 20/08/2023
+
+Re: NORD-RW ref NRW-10053 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 70.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+19,54,2021-03-22,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 22/03/2021
+
+Re: NORD-RW ref NRW-10054 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (54% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+20,57,2024-09-16,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 16/09/2024
+
+Re: NORD-RW ref NRW-10057 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 100.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+21,74,2025-01-15,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 15/01/2025
+
+Re: NORD-RW ref NRW-10074 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (1% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+22,77,2025-07-24,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 24/07/2025
+
+Re: NORD-RW ref NRW-10077 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (54% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+23,83,2021-11-18,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 18/11/2021
+
+Re: NORD-RW ref NRW-10083 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (14% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+24,91,2025-12-14,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 14/12/2025
+
+Re: NORD-RW ref NRW-10091 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (56% by pyrosequencing). KPS 60.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+25,96,2023-01-21,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 21/01/2023
+
+Re: NORD-RW ref NRW-10096 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+26,100,2024-10-13,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 13/10/2024
+
+Re: NORD-RW ref NRW-10100 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 100.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+27,102,2024-08-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 04/08/2024
+
+Re: NORD-RW ref NRW-10102 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+28,103,2022-09-20,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 20/09/2022
+
+Re: NORD-RW ref NRW-10103 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (54% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+29,113,2026-02-25,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 25/02/2026
+
+Re: NORD-RW ref NRW-10113 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (58% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+30,114,2025-06-08,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 08/06/2025
+
+Re: NORD-RW ref NRW-10114 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+31,117,2025-08-15,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 15/08/2025
+
+Re: NORD-RW ref NRW-10117 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 11 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+32,118,2024-05-02,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 02/05/2024
+
+Re: NORD-RW ref NRW-10118 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+33,124,2022-04-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 04/04/2022
+
+Re: NORD-RW ref NRW-10124 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+34,127,2025-01-20,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 20/01/2025
+
+Re: NORD-RW ref NRW-10127 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 11 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (46% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+35,128,2022-06-25,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 25/06/2022
+
+Re: NORD-RW ref NRW-10128 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+36,135,2025-07-20,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 20/07/2025
+
+Re: NORD-RW ref NRW-10135 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+37,140,2025-01-31,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 31/01/2025
+
+Re: NORD-RW ref NRW-10140 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (44% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+38,141,2024-04-28,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 28/04/2024
+
+Re: NORD-RW ref NRW-10141 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+39,142,2025-09-19,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 19/09/2025
+
+Re: NORD-RW ref NRW-10142 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (19% by pyrosequencing). KPS 80.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+40,144,2025-07-26,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 26/07/2025
+
+Re: NORD-RW ref NRW-10144 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (25% by pyrosequencing). KPS 80.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+41,148,2026-01-02,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 02/01/2026
+
+Re: NORD-RW ref NRW-10148 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (49% by pyrosequencing). KPS 100.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+42,153,2025-03-25,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 25/03/2025
+
+Re: NORD-RW ref NRW-10153 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (58% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+43,155,2022-05-25,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 25/05/2022
+
+Re: NORD-RW ref NRW-10155 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+44,160,2021-08-09,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 09/08/2021
+
+Re: NORD-RW ref NRW-10160 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+45,167,2023-09-06,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 06/09/2023
+
+Re: NORD-RW ref NRW-10167 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (41% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+46,168,2022-01-17,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 17/01/2022
+
+Re: NORD-RW ref NRW-10168 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (26% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+47,169,2024-05-07,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 07/05/2024
+
+Re: NORD-RW ref NRW-10169 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (60% by pyrosequencing). KPS 60.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+48,172,2024-01-03,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 03/01/2024
+
+Re: NORD-RW ref NRW-10172 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (49% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+49,173,2022-08-27,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 27/08/2022
+
+Re: NORD-RW ref NRW-10173 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+50,175,2025-01-15,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 15/01/2025
+
+Re: NORD-RW ref NRW-10175 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (27% by pyrosequencing). KPS 90.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+51,179,2024-12-22,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 22/12/2024
+
+Re: NORD-RW ref NRW-10179 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+52,183,2022-12-17,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 17/12/2022
+
+Re: NORD-RW ref NRW-10183 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 100.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+53,184,2025-10-10,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 10/10/2025
+
+Re: NORD-RW ref NRW-10184 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (49% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+54,186,2025-04-28,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 28/04/2025
+
+Re: NORD-RW ref NRW-10186 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+55,190,2023-01-15,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 15/01/2023
+
+Re: NORD-RW ref NRW-10190 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+56,191,2021-07-13,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 13/07/2021
+
+Re: NORD-RW ref NRW-10191 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (29% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+57,194,2021-05-22,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 22/05/2021
+
+Re: NORD-RW ref NRW-10194 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+58,199,2024-04-03,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 03/04/2024
+
+Re: NORD-RW ref NRW-10199 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (37% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+59,200,2025-06-13,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 13/06/2025
+
+Re: NORD-RW ref NRW-10200 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 11 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (56% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+60,205,2024-07-24,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 24/07/2024
+
+Re: NORD-RW ref NRW-10205 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (31% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+61,207,2022-02-07,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 07/02/2022
+
+Re: NORD-RW ref NRW-10207 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (40% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+62,213,2021-10-18,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 18/10/2021
+
+Re: NORD-RW ref NRW-10213 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 70.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+63,216,2022-08-27,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 27/08/2022
+
+Re: NORD-RW ref NRW-10216 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (21% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+64,217,2022-04-21,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 21/04/2022
+
+Re: NORD-RW ref NRW-10217 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+65,219,2021-09-18,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 18/09/2021
+
+Re: NORD-RW ref NRW-10219 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (44% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+66,220,2024-05-30,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 30/05/2024
+
+Re: NORD-RW ref NRW-10220 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (40% by pyrosequencing). KPS 70.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+67,221,2021-10-11,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 11/10/2021
+
+Re: NORD-RW ref NRW-10221 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+68,227,2025-04-18,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 18/04/2025
+
+Re: NORD-RW ref NRW-10227 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (52% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+69,234,2022-08-31,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 31/08/2022
+
+Re: NORD-RW ref NRW-10234 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (18% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+70,241,2021-07-12,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 12/07/2021
+
+Re: NORD-RW ref NRW-10241 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+71,242,2023-11-10,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 10/11/2023
+
+Re: NORD-RW ref NRW-10242 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+72,246,2025-02-14,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 14/02/2025
+
+Re: NORD-RW ref NRW-10246 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (25% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+73,247,2021-06-12,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 12/06/2021
+
+Re: NORD-RW ref NRW-10247 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (39% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+74,248,2022-12-10,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 10/12/2022
+
+Re: NORD-RW ref NRW-10248 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+75,254,2024-10-18,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 18/10/2024
+
+Re: NORD-RW ref NRW-10254 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+76,258,2022-09-22,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 22/09/2022
+
+Re: NORD-RW ref NRW-10258 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (27% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+77,263,2021-03-06,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 06/03/2021
+
+Re: NORD-RW ref NRW-10263 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+78,266,2021-09-27,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 27/09/2021
+
+Re: NORD-RW ref NRW-10266 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+79,267,2025-05-23,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 23/05/2025
+
+Re: NORD-RW ref NRW-10267 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+80,276,2024-03-30,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 30/03/2024
+
+Re: NORD-RW ref NRW-10276 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (17% by pyrosequencing). KPS 80.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+81,280,2022-10-03,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 03/10/2022
+
+Re: NORD-RW ref NRW-10280 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (1% by pyrosequencing). KPS 90.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+82,281,2021-04-27,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 27/04/2021
+
+Re: NORD-RW ref NRW-10281 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+83,282,2021-06-20,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 20/06/2021
+
+Re: NORD-RW ref NRW-10282 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (49% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+84,285,2024-05-19,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 19/05/2024
+
+Re: NORD-RW ref NRW-10285 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (37% by pyrosequencing). KPS 60.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+85,288,2023-12-20,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 20/12/2023
+
+Re: NORD-RW ref NRW-10288 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (45% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+86,290,2025-11-15,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 15/11/2025
+
+Re: NORD-RW ref NRW-10290 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+87,293,2021-07-02,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 02/07/2021
+
+Re: NORD-RW ref NRW-10293 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (58% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+88,297,2025-02-09,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 09/02/2025
+
+Re: NORD-RW ref NRW-10297 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+89,299,2026-02-24,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 24/02/2026
+
+Re: NORD-RW ref NRW-10299 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 11 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+90,301,2021-01-27,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 27/01/2021
+
+Re: NORD-RW ref NRW-10301 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (7% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+91,302,2022-12-28,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 28/12/2022
+
+Re: NORD-RW ref NRW-10302 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (42% by pyrosequencing). KPS 80.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+92,303,2024-11-05,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 05/11/2024
+
+Re: NORD-RW ref NRW-10303 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (45% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+93,304,2021-05-13,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 13/05/2021
+
+Re: NORD-RW ref NRW-10304 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (24% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+94,309,2025-06-26,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 26/06/2025
+
+Re: NORD-RW ref NRW-10309 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (51% by pyrosequencing). KPS 70.
+On dexamethasone 16 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+95,312,2023-03-01,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 01/03/2023
+
+Re: NORD-RW ref NRW-10312 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (26% by pyrosequencing). KPS 60.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+96,315,2024-08-05,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 05/08/2024
+
+Re: NORD-RW ref NRW-10315 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (1% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+97,319,2024-11-24,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 24/11/2024
+
+Re: NORD-RW ref NRW-10319 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 80.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+98,321,2022-11-14,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 14/11/2022
+
+Re: NORD-RW ref NRW-10321 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+99,322,2021-10-16,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 16/10/2021
+
+Re: NORD-RW ref NRW-10322 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (51% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+100,323,2024-05-31,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 31/05/2024
+
+Re: NORD-RW ref NRW-10323 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (4% by pyrosequencing). KPS 80.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+101,324,2021-10-07,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 07/10/2021
+
+Re: NORD-RW ref NRW-10324 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (20% by pyrosequencing). KPS 100.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+102,325,2022-02-18,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 18/02/2022
+
+Re: NORD-RW ref NRW-10325 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (13% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+103,330,2021-09-21,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 21/09/2021
+
+Re: NORD-RW ref NRW-10330 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (46% by pyrosequencing). KPS 70.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+104,334,2025-04-07,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 07/04/2025
+
+Re: NORD-RW ref NRW-10334 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (16% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+105,343,2024-07-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 06, Neuro-oncology Clinic
+Clinic date: 04/07/2024
+
+Re: NORD-RW ref NRW-10343 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+106,345,2023-11-29,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 29/11/2023
+
+Re: NORD-RW ref NRW-10345 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (21% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+107,346,2024-07-03,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 03/07/2024
+
+Re: NORD-RW ref NRW-10346 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+108,352,2025-05-12,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 05, Neuro-oncology Clinic
+Clinic date: 12/05/2025
+
+Re: NORD-RW ref NRW-10352 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (5% by pyrosequencing). KPS 90.
+On dexamethasone 4 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+109,354,2023-12-26,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 26/12/2023
+
+Re: NORD-RW ref NRW-10354 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (33% by pyrosequencing). KPS 100.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+110,355,2025-02-19,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 19/02/2025
+
+Re: NORD-RW ref NRW-10355 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 70.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+111,359,2023-04-12,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 12/04/2023
+
+Re: NORD-RW ref NRW-10359 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (55% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+112,362,2025-07-15,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 15/07/2025
+
+Re: NORD-RW ref NRW-10362 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (19% by pyrosequencing). KPS 80.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+113,363,2023-12-11,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 07, Neuro-oncology Clinic
+Clinic date: 11/12/2023
+
+Re: NORD-RW ref NRW-10363 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 8 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (59% by pyrosequencing). KPS 70.
+On dexamethasone 8 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+114,368,2025-11-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 08, Neuro-oncology Clinic
+Clinic date: 04/11/2025
+
+Re: NORD-RW ref NRW-10368 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 5 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (6% by pyrosequencing). KPS 60.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+115,369,2025-12-04,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 04/12/2025
+
+Re: NORD-RW ref NRW-10369 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 9 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (45% by pyrosequencing). KPS 60.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+116,370,2022-01-30,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 04, Neuro-oncology Clinic
+Clinic date: 30/01/2022
+
+Re: NORD-RW ref NRW-10370 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (25% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+117,372,2023-05-13,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 03, Neuro-oncology Clinic
+Clinic date: 13/05/2023
+
+Re: NORD-RW ref NRW-10372 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 7 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (2% by pyrosequencing). KPS 70.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+118,378,2021-11-13,,2000000042,2000000043,Neuro-oncology clinic letter,"NORD-RW contributing site 02, Neuro-oncology Clinic
+Clinic date: 13/11/2021
+
+Re: NORD-RW ref NRW-10378 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 10 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter unmethylated (3% by pyrosequencing). KPS 80.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+119,379,2024-08-20,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 20/08/2024
+
+Re: NORD-RW ref NRW-10379 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 11 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (54% by pyrosequencing). KPS 70.
+On dexamethasone 2 mg daily.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,
+120,380,2021-08-19,,2000000042,2000000043,Neuro-oncology clinic letter,"Ardcloon General Hospital, Neuro-oncology Clinic
+Clinic date: 19/08/2021
+
+Re: NORD-RW ref NRW-10380 (de-identified)
+
+Reviewed after MDT discussion. Progressive disease 6 months after completing chemoradiotherapy.
+Glioblastoma, IDH-wildtype (IDH1 R132H negative on IHC).
+MGMT promoter methylated (61% by pyrosequencing). KPS 90.
+Not on steroids.
+Plan: lomustine 110 mg/m2 every six weeks.",2000000044,2000000045,,,,abstraction set v2,,

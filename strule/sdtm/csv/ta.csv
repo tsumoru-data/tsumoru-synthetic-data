@@ -1,0 +1,7 @@
+STUDYID,DOMAIN,ARMCD,ARM,TAETORD,ETCD,ELEMENT,TABRANCH,TATRANS,EPOCH
+AX4471-B-R201,TA,LOMU,Lomustine 110 mg/m2 Q6W,1,SCRN,Screening,Randomised to Lomustine 110 mg/m2 Q6W,,SCREENING
+AX4471-B-R201,TA,LOMU,Lomustine 110 mg/m2 Q6W,2,LOMU,Lomustine,,"Treatment cycles repeat until progression, unacceptable toxicity or withdrawal",TREATMENT
+AX4471-B-R201,TA,LOMU,Lomustine 110 mg/m2 Q6W,3,FU,Follow-up,,,FOLLOW-UP
+AX4471-B-R201,TA,RIVO,Rivo-Ect 1.8 mg/kg Q3W,1,SCRN,Screening,Randomised to Rivo-Ect 1.8 mg/kg Q3W,,SCREENING
+AX4471-B-R201,TA,RIVO,Rivo-Ect 1.8 mg/kg Q3W,2,RIVO,Rivo-Ect,,"Treatment cycles repeat until progression, unacceptable toxicity or withdrawal",TREATMENT
+AX4471-B-R201,TA,RIVO,Rivo-Ect 1.8 mg/kg Q3W,3,FU,Follow-up,,,FOLLOW-UP

@@ -1,0 +1,64 @@
+STUDYID,DOMAIN,TSSEQ,TSGRPID,TSPARMCD,TSPARM,TSVAL,TSVALNF,TSVALCD,TSVCDREF,TSVCDVER
+AX4471-B-R201,TS,1,,TITLE,Trial Title,"A Phase 3, randomised, open-label study of rivosumab entectin (AX4471), an anti-Fn14 antibody-drug conjugate, versus lomustine in Fn14-positive IDH-wildtype glioblastoma at first recurrence (STRULE-Glioma01)",,,,
+AX4471-B-R201,TS,1,,SPONSOR,Clinical Study Sponsor,Sperrin Biologics,,,,
+AX4471-B-R201,TS,1,,TPHASE,Trial Phase Classification,PHASE III TRIAL,,C15602,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,STYPE,Study Type,INTERVENTIONAL,,C98388,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,TTYPE,Trial Type,EFFICACY,,C49666,CDISC CT,2026-03-27
+AX4471-B-R201,TS,2,,TTYPE,Trial Type,SAFETY,,C49667,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,TINDTP,Trial Intent Type,TREATMENT,,C49656,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,INDIC,Trial Disease/Condition Indication,"Glioblastoma, IDH-wildtype, at first recurrence",,,,
+AX4471-B-R201,TS,1,,TDIGRP,Diagnosis Group,Fn14-positive recurrent glioblastoma,,,,
+AX4471-B-R201,TS,1,,THERAREA,Therapeutic Area,Oncology,,,,
+AX4471-B-R201,TS,1,,RDIND,Rare Disease Indicator,Y,,C49488,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,PDSTIND,Pediatric Study Indicator,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,PDPSTIND,Pediatric Postmarket Study Indicator,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,HLTSUBJI,Healthy Subject Indicator,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,SEXPOP,Sex of Participants,BOTH,,C49636,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,AGEMIN,Planned Minimum Age of Subjects,P18Y,,,ISO 8601,
+AX4471-B-R201,TS,1,,AGEMAX,Planned Maximum Age of Subjects,,PINF,,,
+AX4471-B-R201,TS,1,,PLANSUB,Planned Number of Subjects,420,,,,
+AX4471-B-R201,TS,1,,ACTSUB,Actual Number of Subjects,425,,,,
+AX4471-B-R201,TS,1,,NARMS,Planned Number of Arms,2,,,,
+AX4471-B-R201,TS,1,,RANDOM,Trial is Randomized,Y,,C49488,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,RANDQT,Randomization Quotient,0.5,,,,
+AX4471-B-R201,TS,1,,STRATFCT,Stratification Factor,"MGMT promoter methylation status (methylated, unmethylated, unknown)",,,,
+AX4471-B-R201,TS,2,,STRATFCT,Stratification Factor,"Karnofsky performance status (90 to 100, 70 to 80)",,,,
+AX4471-B-R201,TS,1,,TBLIND,Trial Blinding Schema,OPEN LABEL,,C49659,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,TCNTRL,Control Type,ACTIVE,,C49649,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,INTMODEL,Intervention Model,PARALLEL,,C82639,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,INTTYPE,Intervention Type,DRUG,,C1909,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,TRT,Investigational Therapy or Treatment,Rivosumab entectin,,,,
+AX4471-B-R201,TS,1,,PCLAS,Pharmacologic Class,"Antibody-drug conjugate (anti-Fn14, monomethyl auristatin E)",,,,
+AX4471-B-R201,TS,1,,COMPTRT,Comparative Treatment Name,Lomustine,,,,
+AX4471-B-R201,TS,1,,ROUTE,Route of Administration,INTRAVENOUS,,C38276,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,DOSE,Dose per Administration,1.8,,,,
+AX4471-B-R201,TS,1,,DOSU,Dose Units,mg/kg,,C67401,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,DOSFRQ,Dosing Frequency,EVERY 3 WEEKS,,C64535,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,ADDON,Added on to Existing Treatments,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,ADAPT,Adaptive Design,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,EXTTIND,Extension Trial Indicator,N,,C49487,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,DMCIND,Data Monitoring Committee Indicator,Y,,C49488,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,ONGOSIND,Ongoing Study Indicator,Y,,C49488,CDISC CT,2026-03-27
+AX4471-B-R201,TS,1,,OBJPRIM,Trial Primary Objective,To compare overall survival between rivosumab entectin and lomustine,,,,
+AX4471-B-R201,TS,1,,OBJSEC,Trial Secondary Objective,"To compare progression-free survival and objective response by RANO 2.0 (blinded independent central review), and to describe safety and pharmacokinetics",,,,
+AX4471-B-R201,TS,1,,OUTMSPRI,Primary Outcome Measure,Overall survival,,,,
+AX4471-B-R201,TS,1,,OUTMSSEC,Secondary Outcome Measure,"Progression-free survival by RANO 2.0, BICR",,,,
+AX4471-B-R201,TS,2,,OUTMSSEC,Secondary Outcome Measure,"Objective response rate by RANO 2.0, BICR",,,,
+AX4471-B-R201,TS,1,,SSTDTC,Study Start Date,2023-06-30,,,ISO 8601,
+AX4471-B-R201,TS,1,,DCUTDTC,Data Cutoff Date,2026-04-22,,,ISO 8601,
+AX4471-B-R201,TS,1,,DCUTDESC,Data Cutoff Description,Final overall survival analysis,,,,
+AX4471-B-R201,TS,1,,SDTMVER,SDTM Version,2.0,,,,
+AX4471-B-R201,TS,1,,SDTIGVER,SDTM IG Version,3.4,,,,
+AX4471-B-R201,TS,1,,REGID,Registry Identifier,,NA,,,
+AX4471-B-R201,TS,1,,FCNTRY,Planned Country of Investigational Sites,USA,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,2,,FCNTRY,Planned Country of Investigational Sites,GBR,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,3,,FCNTRY,Planned Country of Investigational Sites,IRL,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,4,,FCNTRY,Planned Country of Investigational Sites,DEU,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,5,,FCNTRY,Planned Country of Investigational Sites,FRA,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,6,,FCNTRY,Planned Country of Investigational Sites,ITA,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,7,,FCNTRY,Planned Country of Investigational Sites,ESP,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,8,,FCNTRY,Planned Country of Investigational Sites,NLD,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,9,,FCNTRY,Planned Country of Investigational Sites,BEL,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,10,,FCNTRY,Planned Country of Investigational Sites,POL,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,11,,FCNTRY,Planned Country of Investigational Sites,CAN,,,ISO 3166-1 alpha-3,
+AX4471-B-R201,TS,12,,FCNTRY,Planned Country of Investigational Sites,AUS,,,ISO 3166-1 alpha-3,

@@ -1,0 +1,60 @@
+{
+ "linked_hes": {
+  "tables": {
+   "cdm_source": 1,
+   "concept": 46,
+   "concept_class": 10,
+   "condition_occurrence": 4280,
+   "death": 1815,
+   "domain": 10,
+   "drug_exposure": 4237,
+   "location": 5,
+   "measurement": 2873,
+   "observation_period": 2140,
+   "person": 2140,
+   "procedure_occurrence": 2170,
+   "visit_occurrence": 2170,
+   "vocabulary": 1
+  },
+  "errors": []
+ },
+ "mps_track": {
+  "tables": {
+   "care_site": 34,
+   "cdm_source": 1,
+   "concept": 46,
+   "concept_class": 10,
+   "condition_occurrence": 72,
+   "death": 1,
+   "domain": 10,
+   "drug_exposure": 248,
+   "location": 12,
+   "measurement": 643,
+   "observation": 144,
+   "observation_period": 72,
+   "person": 72,
+   "vocabulary": 1
+  },
+  "errors": []
+ },
+ "nord_rw": {
+  "tables": {
+   "care_site": 8,
+   "cdm_source": 1,
+   "concept": 46,
+   "concept_class": 10,
+   "condition_occurrence": 1580,
+   "death": 509,
+   "domain": 10,
+   "drug_exposure": 3208,
+   "measurement": 2350,
+   "note": 120,
+   "note_nlp": 120,
+   "observation_period": 600,
+   "person": 600,
+   "procedure_occurrence": 1200,
+   "vocabulary": 1
+  },
+  "errors": []
+ }
+}

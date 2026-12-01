@@ -1,0 +1,117 @@
+STUDYID,USUBJID,TRT01P,TRT01PN,TRT01A,TRT01AN,TRTSDT,TRTEDT,SAFFL,PARAMCD,AVAL,PARAM,PARAMN,ASEQ
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,2024-06-04,2024-06-04,Y,CELLDOSE,6.2,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,2024-06-04,2024-06-04,Y,ERTNINF,61,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,2024-06-04,2024-06-04,Y,ERTCUMD,30.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,2024-06-04,2024-06-04,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-101-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-03-26,2026-03-03,Y,ERTNINF,52,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-101-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-03-26,2026-03-03,Y,ERTCUMD,26,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,2024-06-09,2024-06-09,Y,CELLDOSE,7.9,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,2024-06-09,2024-06-09,Y,ERTNINF,60,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,2024-06-09,2024-06-09,Y,ERTCUMD,30,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,2024-06-09,2024-06-09,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-101-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-03-27,2026-03-04,Y,ERTNINF,51,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-101-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-03-27,2026-03-04,Y,ERTCUMD,25.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,2024-07-03,2024-07-03,Y,CELLDOSE,5.3,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,2024-07-03,2024-07-03,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,2024-07-03,2024-07-03,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,2024-07-03,2024-07-03,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-101-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-04-25,2026-03-05,Y,ERTNINF,54,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-101-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-04-25,2026-03-05,Y,ERTCUMD,27,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,2024-07-18,2024-07-18,Y,CELLDOSE,6.6,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,2024-07-18,2024-07-18,Y,ERTNINF,24,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,2024-07-18,2024-07-18,Y,ERTCUMD,12,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,2024-07-18,2024-07-18,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-102-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-05-14,2026-03-03,Y,ERTNINF,51,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-102-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-05-14,2026-03-03,Y,ERTCUMD,25.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,2024-08-05,2024-08-05,Y,CELLDOSE,3.1,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,2024-08-05,2024-08-05,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,2024-08-05,2024-08-05,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,2024-08-05,2024-08-05,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,2024-07-25,2024-07-25,Y,CELLDOSE,4.3,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,2024-07-25,2024-07-25,Y,ERTNINF,53,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,2024-07-25,2024-07-25,Y,ERTCUMD,26.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,2024-07-25,2024-07-25,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,2024-08-07,2024-08-07,Y,CELLDOSE,7.6,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,2024-08-07,2024-08-07,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,2024-08-07,2024-08-07,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,2024-08-07,2024-08-07,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-102-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-05-23,2026-03-05,Y,ERTNINF,54,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-102-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-05-23,2026-03-05,Y,ERTCUMD,27,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,2024-09-19,2024-09-19,Y,CELLDOSE,6.5,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,2024-09-19,2024-09-19,Y,ERTNINF,61,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,2024-09-19,2024-09-19,Y,ERTCUMD,30.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,2024-09-19,2024-09-19,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,2024-09-18,2024-09-18,Y,CELLDOSE,6.8,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,2024-09-18,2024-09-18,Y,ERTNINF,22,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,2024-09-18,2024-09-18,Y,ERTCUMD,11,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,2024-09-18,2024-09-18,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,2024-09-12,2024-09-12,Y,CELLDOSE,4.5,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,2024-09-12,2024-09-12,Y,ERTNINF,63,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,2024-09-12,2024-09-12,Y,ERTCUMD,31.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,2024-09-12,2024-09-12,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,2024-09-03,2024-09-03,Y,CELLDOSE,6.5,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,2024-09-03,2024-09-03,Y,ERTNINF,61,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,2024-09-03,2024-09-03,Y,ERTCUMD,30.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,2024-09-03,2024-09-03,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-103-005,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-07-08,2026-03-09,Y,ERTNINF,52,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-103-005,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-07-08,2026-03-09,Y,ERTCUMD,26,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,2024-10-11,2024-10-11,Y,CELLDOSE,5.1,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,2024-10-11,2024-10-11,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,2024-10-11,2024-10-11,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,2024-10-11,2024-10-11,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-104-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-07-28,2026-03-08,Y,ERTNINF,53,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-104-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-07-28,2026-03-08,Y,ERTCUMD,26.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,2024-10-24,2024-10-24,Y,CELLDOSE,5.2,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,2024-10-24,2024-10-24,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,2024-10-24,2024-10-24,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,2024-10-24,2024-10-24,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,2024-10-18,2024-10-18,Y,CELLDOSE,3.9,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,2024-10-18,2024-10-18,Y,ERTNINF,21,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,2024-10-18,2024-10-18,Y,ERTCUMD,10.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,2024-10-18,2024-10-18,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,2024-11-06,2024-11-06,Y,CELLDOSE,5.1,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,2024-11-06,2024-11-06,Y,ERTNINF,22,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,2024-11-06,2024-11-06,Y,ERTCUMD,11,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,2024-11-06,2024-11-06,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-105-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-09-06,2026-03-06,Y,ERTNINF,51,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-105-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-09-06,2026-03-06,Y,ERTCUMD,25.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-105-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-08-30,2026-03-06,Y,ERTNINF,54,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-105-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-08-30,2026-03-06,Y,ERTCUMD,27,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,2024-11-22,2024-11-22,Y,CELLDOSE,5.3,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,2024-11-22,2024-11-22,Y,ERTNINF,21,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,2024-11-22,2024-11-22,Y,ERTCUMD,10.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,2024-11-22,2024-11-22,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,2024-11-30,2024-11-30,Y,CELLDOSE,7.7,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,2024-11-30,2024-11-30,Y,ERTNINF,21,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,2024-11-30,2024-11-30,Y,ERTCUMD,10.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,2024-11-30,2024-11-30,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,2024-12-30,2024-12-30,Y,CELLDOSE,6,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,2024-12-30,2024-12-30,Y,ERTNINF,22,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,2024-12-30,2024-12-30,Y,ERTCUMD,11,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,2024-12-30,2024-12-30,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-106-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-10-19,2026-03-07,Y,ERTNINF,53,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-106-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-10-19,2026-03-07,Y,ERTCUMD,26.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,2025-01-07,2025-01-07,Y,CELLDOSE,8.4,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,2025-01-07,2025-01-07,Y,ERTNINF,23,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,2025-01-07,2025-01-07,Y,ERTCUMD,11.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,2025-01-07,2025-01-07,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-106-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-10-17,2026-03-05,Y,ERTNINF,53,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-106-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-10-17,2026-03-05,Y,ERTCUMD,26.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,2025-01-03,2025-01-03,Y,CELLDOSE,6.7,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,2025-01-03,2025-01-03,Y,ERTNINF,43,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,2025-01-03,2025-01-03,Y,ERTCUMD,21.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,2025-01-03,2025-01-03,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,2025-01-14,2025-01-14,Y,CELLDOSE,6.7,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,2025-01-14,2025-01-14,Y,ERTNINF,22,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,2025-01-14,2025-01-14,Y,ERTCUMD,11,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,2025-01-14,2025-01-14,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,2025-01-18,2025-01-18,Y,CELLDOSE,5.6,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,2025-01-18,2025-01-18,Y,ERTNINF,21,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,2025-01-18,2025-01-18,Y,ERTCUMD,10.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,2025-01-18,2025-01-18,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4
+GX2210-H-G202,GX2210-H-G202-108-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-11-13,2026-03-04,Y,ERTNINF,51,"Number of idursulfase infusions, randomisation to month 12",2,1
+GX2210-H-G202,GX2210-H-G202-108-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,2024-11-13,2026-03-04,Y,ERTCUMD,25.5,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,2
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,2025-01-23,2025-01-23,Y,CELLDOSE,4.6,GX2210-cel CD34+ cell dose (10^6 cells/kg),1,1
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,2025-01-23,2025-01-23,Y,ERTNINF,42,"Number of idursulfase infusions, randomisation to month 12",2,2
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,2025-01-23,2025-01-23,Y,ERTCUMD,21,"Cumulative idursulfase dose, randomisation to month 12 (mg/kg)",3,3
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,2025-01-23,2025-01-23,Y,BUCUMD,12.8,Cumulative busulfan dose (mg/kg),4,4

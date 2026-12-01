@@ -1,0 +1,55 @@
+STUDYID,DOMAIN,TSSEQ,TSGRPID,TSPARMCD,TSPARM,TSVAL,TSVALNF,TSVALCD,TSVCDREF,TSVCDVER
+GX2210-H-G202,TS,1,,TITLE,Trial Title,"A Phase 2, randomised, open-label study of GX2210-cel, an ex vivo gene-edited autologous stem cell therapy, versus continued idursulfase in boys aged 5 to 12 with attenuated mucopolysaccharidosis type II (SHAUN-H)",,,,
+GX2210-H-G202,TS,1,,SPONSOR,Clinical Study Sponsor,Dregish Therapeutics,,,,
+GX2210-H-G202,TS,1,,TPHASE,Trial Phase Classification,PHASE II TRIAL,,C15601,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,STYPE,Study Type,INTERVENTIONAL,,C98388,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,TTYPE,Trial Type,EFFICACY,,C49666,CDISC CT,2026-03-27
+GX2210-H-G202,TS,2,,TTYPE,Trial Type,SAFETY,,C49667,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,TINDTP,Trial Intent Type,TREATMENT,,C49656,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,INDIC,Trial Disease/Condition Indication,Mucopolysaccharidosis type II,,,,
+GX2210-H-G202,TS,1,,TDIGRP,Diagnosis Group,Attenuated mucopolysaccharidosis type II (Hunter syndrome),,,,
+GX2210-H-G202,TS,1,,THERAREA,Therapeutic Area,Rare diseases,,,,
+GX2210-H-G202,TS,1,,CTAUG,CDISC Therapeutic Area User Guide,Rare Diseases Therapeutic Area User Guide v1.0,,,,
+GX2210-H-G202,TS,1,,RDIND,Rare Disease Indicator,Y,,C49488,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,PDSTIND,Pediatric Study Indicator,Y,,C49488,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,PDPSTIND,Pediatric Postmarket Study Indicator,N,,C49487,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,HLTSUBJI,Healthy Subject Indicator,N,,C49487,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,SEXPOP,Sex of Participants,M,,C20197,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,AGEMIN,Planned Minimum Age of Subjects,P5Y,,,ISO 8601,
+GX2210-H-G202,TS,1,,AGEMAX,Planned Maximum Age of Subjects,P12Y,,,ISO 8601,
+GX2210-H-G202,TS,1,,PLANSUB,Planned Number of Subjects,36,,,,
+GX2210-H-G202,TS,1,,ACTSUB,Actual Number of Subjects,36,,,,
+GX2210-H-G202,TS,1,,NARMS,Planned Number of Arms,2,,,,
+GX2210-H-G202,TS,1,,RANDOM,Trial is Randomized,Y,,C49488,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,RANDQT,Randomization Quotient,0.67,,,,
+GX2210-H-G202,TS,1,,STRATFCT,Stratification Factor,Baseline urinary GAG above or below the median,,,,
+GX2210-H-G202,TS,1,,TBLIND,Trial Blinding Schema,OPEN LABEL,,C49659,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,TCNTRL,Control Type,ACTIVE,,C49649,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,INTMODEL,Intervention Model,PARALLEL,,C82639,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,INTTYPE,Intervention Type,GENETIC,,C15238,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,TRT,Investigational Therapy or Treatment,GX2210-cel,,,,
+GX2210-H-G202,TS,1,,PCLAS,Pharmacologic Class,Gene-modified autologous haematopoietic stem cell therapy,,,,
+GX2210-H-G202,TS,1,,CURTRT,Current Therapy or Treatment,Idursulfase,,,,
+GX2210-H-G202,TS,1,,ROUTE,Route of Administration,INTRAVENOUS,,C38276,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,DOSFRQ,Dosing Frequency,ONCE,,C64576,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,ADDON,Added on to Existing Treatments,N,,C49487,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,ADAPT,Adaptive Design,N,,C49487,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,EXTTIND,Extension Trial Indicator,N,,C49487,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,DMCIND,Data Monitoring Committee Indicator,Y,,C49488,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,ONGOSIND,Ongoing Study Indicator,Y,,C49488,CDISC CT,2026-03-27
+GX2210-H-G202,TS,1,,LENGTH,Trial Length,P18M,,,ISO 8601,
+GX2210-H-G202,TS,1,,STOPRULE,Study Stop Rules,Stop enrolment after a second case of veno-occlusive disease grade 3 or higher,,,,
+GX2210-H-G202,TS,1,,OBJPRIM,Trial Primary Objective,To compare the proportion of patients who are ERT-free at month 12 with urinary GAG no more than 20% above baseline,,,,
+GX2210-H-G202,TS,1,,OBJSEC,Trial Secondary Objective,"To compare plasma IDS activity, urinary GAG, liver and spleen volume, 6-minute walk distance, FVC % predicted, the ranked composite of 6MWT and FVC, and Vineland-3 scores, and to describe safety",,,,
+GX2210-H-G202,TS,1,,SSTDTC,Study Start Date,2024-02-15,,,ISO 8601,
+GX2210-H-G202,TS,1,,DCUTDTC,Data Cutoff Date,2026-03-09,,,ISO 8601,
+GX2210-H-G202,TS,1,,DCUTDESC,Data Cutoff Description,Month 12 primary analysis,,,,
+GX2210-H-G202,TS,1,,SDTMVER,SDTM Version,2.0,,,,
+GX2210-H-G202,TS,1,,SDTIGVER,SDTM IG Version,3.4,,,,
+GX2210-H-G202,TS,1,,REGID,Registry Identifier,,NA,,,
+GX2210-H-G202,TS,1,,FCNTRY,Planned Country of Investigational Sites,GBR,,,ISO 3166-1 alpha-3,
+GX2210-H-G202,TS,2,,FCNTRY,Planned Country of Investigational Sites,DEU,,,ISO 3166-1 alpha-3,
+GX2210-H-G202,TS,3,,FCNTRY,Planned Country of Investigational Sites,FRA,,,ISO 3166-1 alpha-3,
+GX2210-H-G202,TS,4,,FCNTRY,Planned Country of Investigational Sites,NLD,,,ISO 3166-1 alpha-3,
+GX2210-H-G202,TS,5,,FCNTRY,Planned Country of Investigational Sites,ESP,,,ISO 3166-1 alpha-3,
+GX2210-H-G202,TS,6,,FCNTRY,Planned Country of Investigational Sites,USA,,,ISO 3166-1 alpha-3,

@@ -1,0 +1,13 @@
+location_id,address_1,address_2,city,state,zip,county,location_source_value,country_concept_id,country_source_value,latitude,longitude
+1,,,,,,,BE,,BE,,
+2,,,,,,,BR,,BR,,
+3,,,,,,,CA,,CA,,
+4,,,,,,,DE,,DE,,
+5,,,,,,,ES,,ES,,
+6,,,,,,,FR,,FR,,
+7,,,,,,,IE,,IE,,
+8,,,,,,,IT,,IT,,
+9,,,,,,,NL,,NL,,
+10,,,,,,,PT,,PT,,
+11,,,,,,,UK,,UK,,
+12,,,,,,,US,,US,,

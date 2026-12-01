@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "tsumoru-synthetic-data: synthetic CDISC studies and linked real-world data"
+version: 1.0.0
+date-released: 2026-12-01
+authors:
+  - family-names: "Mc Cawille"
+    given-names: "Stephen"
+repository-code: "https://github.com/tsumoru-data/tsumoru-synthetic-data"
+url: "https://github.com/tsumoru-data/tsumoru-synthetic-data"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+keywords:
+  - synthetic data
+  - CDISC
+  - SDTM
+  - ADaM
+  - OMOP
+  - clinical trials
+abstract: >-
+  Two fictional clinical studies in CDISC SDTM and ADaM format (STRULE-Glioma01
+  and SHAUN-H) with linked synthetic real-world data in OMOP CDM 5.4. All data
+  are invented.

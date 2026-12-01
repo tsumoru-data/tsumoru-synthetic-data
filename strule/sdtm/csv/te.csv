@@ -1,0 +1,5 @@
+STUDYID,DOMAIN,ETCD,ELEMENT,TESTRL,TEENRL
+AX4471-B-R201,TE,SCRN,Screening,Informed consent,First dose of study treatment
+AX4471-B-R201,TE,RIVO,Rivo-Ect,First dose of rivosumab entectin,Decision to stop study treatment
+AX4471-B-R201,TE,LOMU,Lomustine,First dose of lomustine,Decision to stop study treatment
+AX4471-B-R201,TE,FU,Follow-up,Day after the decision to stop study treatment,"Death, withdrawal or end of study"

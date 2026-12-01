@@ -1,0 +1,2 @@
+cdm_source_name,cdm_source_abbreviation,cdm_holder,source_description,source_documentation_reference,cdm_etl_reference,source_release_date,cdm_release_date,cdm_version,cdm_version_concept_id,vocabulary_version
+"Linked HES and cancer registry extract, glioblastoma (fictional)",HES-CR-GBM,"NHS secure data environment, project 0417 (fictional)",Synthetic linked hospital episodes and cancer registry records for the tsumoru benchmark. HES suppression applies to all outputs.,,rwd_omop/R/20_linked_hes.R,2026-03-31,2026-11-04,5.4,2000000046,TSUMORU 2026-11-04

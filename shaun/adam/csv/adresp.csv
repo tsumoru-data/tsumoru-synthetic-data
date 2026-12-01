@@ -1,0 +1,109 @@
+STUDYID,USUBJID,TRT01P,TRT01PN,TRT01A,TRT01AN,STRAT1R,STRAT1RN,FASFL,SAFFL,PPROTFL,PARAMCD,PARAM,PARAMN,AVAL,AVALC,ADT,ADY,AVISIT,AVISITN,ANL01FL,ASEQ
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-05-26,357,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-05-26,357,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-05-26,357,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-03-22,362,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-03-22,362,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-03-22,362,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-05-31,357,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-05-31,357,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-05-31,357,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-03-16,355,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-03-16,355,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-03-16,355,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-07-04,367,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-07-04,367,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-07-04,367,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-05-07,378,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-05-07,378,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-05-07,378,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-07-27,375,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-07-27,375,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-101-007,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-07-27,375,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-001,GX2210-cel,1,,,UGAG <= MEDIAN,2,Y,N,N,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-07-13,,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-001,GX2210-cel,1,,,UGAG <= MEDIAN,2,Y,N,N,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-07-13,,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-001,GX2210-cel,1,,,UGAG <= MEDIAN,2,Y,N,N,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-07-13,,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-05-03,355,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-05-03,355,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-05-03,355,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-08-01,362,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-08-01,362,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-003,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-08-01,362,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-08-06,378,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-08-06,378,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-08-06,378,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-08-05,364,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-08-05,364,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-005,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-08-05,364,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-102-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-05-29,372,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-102-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,0,N,2025-05-29,372,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-102-006,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-05-29,372,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-09-11,358,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-09-11,358,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-103-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-09-11,358,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-09-04,352,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-09-04,352,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-103-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-09-04,352,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-09-24,378,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-09-24,378,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-103-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-09-24,378,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-09-04,367,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-09-04,367,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-103-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-09-04,367,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-103-005,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,N,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-07-05,363,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-103-005,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,N,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-07-05,363,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-103-005,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,N,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-07-05,363,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-10-17,372,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-10-17,372,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-104-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-10-17,372,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-104-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-07-31,369,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-104-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-07-31,369,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-104-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-07-31,369,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-10-24,366,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-10-24,366,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-104-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-10-24,366,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-10-27,375,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-10-27,375,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-104-004,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-10-27,375,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-11-12,372,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-11-12,372,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-104-005,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-11-12,372,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-105-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-08-28,357,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-105-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-08-28,357,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-105-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-08-28,357,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-105-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-09-11,378,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-105-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-09-11,378,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-105-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-09-11,378,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-11-10,354,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-11-10,354,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-105-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-11-10,354,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-12-04,370,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-12-04,370,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-105-004,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-12-04,370,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-12-23,359,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-12-23,359,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-106-001,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-12-23,359,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-106-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-10-18,365,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-106-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-10-18,365,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-106-002,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-10-18,365,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2025-12-25,353,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-12-25,353,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-106-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2025-12-25,353,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-106-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-10-21,370,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-106-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-10-21,370,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-106-004,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-10-21,370,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-12-27,359,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-12-27,359,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-107-001,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-12-27,359,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2026-01-06,358,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2026-01-06,358,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-107-002,GX2210-cel,1,GX2210-cel,1,UGAG <= MEDIAN,2,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2026-01-06,358,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,1,Y,2026-01-17,365,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2026-01-17,365,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-107-003,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,1,Y,2026-01-17,365,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-108-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2025-11-02,355,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-108-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2025-11-02,355,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-108-001,Continued ERT (idursulfase),2,Continued ERT (idursulfase),2,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2025-11-02,355,Month 12,360,Y,3
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,ERTFREE,ERT-free from day 98 to month 12,1,0,N,2026-01-21,364,Month 12,360,Y,1
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,GAGCRIT,Urinary GAG at month 12 no more than 20% above baseline,2,1,Y,2026-01-21,364,Month 12,360,Y,2
+GX2210-H-G202,GX2210-H-G202-108-002,GX2210-cel,1,GX2210-cel,1,UGAG > MEDIAN,1,Y,Y,Y,RESP,Responder: ERT-free and uGAG criterion met at month 12,3,0,N,2026-01-21,364,Month 12,360,Y,3

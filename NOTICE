@@ -1,0 +1,40 @@
+tsumoru-synthetic-data
+Copyright 2026 Stephen Mc Cawille
+
+https://github.com/tsumoru-data/tsumoru-synthetic-data
+
+Licences
+--------
+Code (tools/ and the programs in the submission packages) is licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+Data, documents and images (datasets in every format, define.xml files, study
+documents, real-world databases and this repository's documentation) are
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0). See LICENSE-DATA.
+
+Attribution
+-----------
+Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.0.0.
+https://github.com/tsumoru-data/tsumoru-synthetic-data
+
+Fictional content
+-----------------
+All studies, sponsors, products, sites, patients and results are invented. Any
+resemblance to real studies, organisations or people is unintended.
+
+Third-party material
+--------------------
+MedDRA terminology is not included. MedDRA-derived variables are empty; see the
+README. MedDRA is a registered trademark of the International Council for
+Harmonisation (ICH).
+
+CDISC, SDTM, ADaM, Define-XML and Dataset-JSON are standards of the Clinical
+Data Interchange Standards Consortium. The define.xml stylesheets
+(define2-1.xsl) in the submission packages are CDISC files and keep their own
+licence, stated in each file. This project is not affiliated with or endorsed
+by CDISC.
+
+The real-world databases follow the OMOP Common Data Model 5.4 (OHDSI). The
+vocabulary used is a local one made for this project; no licensed vocabulary
+content is included.

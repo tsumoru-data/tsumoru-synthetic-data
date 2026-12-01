@@ -1,0 +1,7 @@
+STUDYID,DOMAIN,ETCD,ELEMENT,TESTRL,TEENRL
+GX2210-H-G202,TE,SCRN,Screening,Informed consent,Randomisation
+GX2210-H-G202,TE,COLL,Cell collection and manufacture,Randomisation to GX2210-cel,First busulfan dose
+GX2210-H-G202,TE,COND,Conditioning,First busulfan dose,GX2210-cel infusion
+GX2210-H-G202,TE,GXTRT,GX2210-cel,GX2210-cel infusion,Month 12 visit
+GX2210-H-G202,TE,ERTTRT,Continued ERT,Randomisation to continued ERT,Month 12 visit
+GX2210-H-G202,TE,FU,Follow-up,"Month 12 visit, or product not released",End of study

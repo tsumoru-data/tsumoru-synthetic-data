@@ -1,0 +1,13 @@
+STUDYID,DOMAIN,IETESTCD,IETEST,IECAT,TIVERS
+GX2210-H-G202,TI,INCL01,Male aged 5 to 12 years at informed consent,INCLUSION,1
+GX2210-H-G202,TI,INCL02,Confirmed MPS II: deficient iduronate-2-sulfatase activity and a pathogenic IDS variant,INCLUSION,1
+GX2210-H-G202,TI,INCL03,Attenuated phenotype: Vineland-3 adaptive behaviour composite of 70 or more,INCLUSION,1
+GX2210-H-G202,TI,INCL04,On weekly idursulfase for at least 12 months before screening,INCLUSION,1
+GX2210-H-G202,TI,INCL05,Able to walk at least 200 metres in the 6-minute walk test,INCLUSION,1
+GX2210-H-G202,TI,INCL06,"Written consent from a parent or guardian, and assent where appropriate for age",INCLUSION,1
+GX2210-H-G202,TI,INCL07,Considered fit for stem cell mobilisation and busulfan conditioning by the investigator,INCLUSION,1
+GX2210-H-G202,TI,EXCL01,Previous haematopoietic stem cell transplant or gene therapy,EXCLUSION,1
+GX2210-H-G202,TI,EXCL02,Significant comorbidity that would interfere with safe participation in the trial,EXCLUSION,1
+GX2210-H-G202,TI,EXCL03,High-titre neutralising antibodies to idursulfase,EXCLUSION,1
+GX2210-H-G202,TI,EXCL04,"Active infection, including HIV, hepatitis B or hepatitis C",EXCLUSION,1
+GX2210-H-G202,TI,EXCL05,Participation in another interventional trial within 3 months of screening,EXCLUSION,1

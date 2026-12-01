@@ -1,0 +1,7 @@
+MedDRA in this release
+
+The MedDRA-derived variables in AE, MH and ADAE are empty in this public release,
+because MedDRA terminology cannot be redistributed. This note replaces any statement
+in the reviewer's guides, SAP or define.xml that these variables hold MedDRA terms.
+To fill them in with your own MedDRA licence, run tools/code_meddra.R.
+CORE reports the empty variables (CORE-000356); this is expected.

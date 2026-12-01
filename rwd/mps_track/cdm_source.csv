@@ -1,0 +1,2 @@
+cdm_source_name,cdm_source_abbreviation,cdm_holder,source_description,source_documentation_reference,cdm_etl_reference,source_release_date,cdm_release_date,cdm_version,cdm_version_concept_id,vocabulary_version
+MPS-Track international MPS natural history registry (fictional),MPS-Track,MPS-Track patient network (fictional); released to Dregish Therapeutics (fictional),Synthetic MPS II registry for the tsumoru benchmark. Patient-level rows stay in the registry environment (fictional agreement).,,rwd_omop/R/30_mps_track.R,2026-05-31,2026-11-04,5.4,2000000046,TSUMORU 2026-11-04

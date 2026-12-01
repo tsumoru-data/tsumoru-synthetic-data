@@ -1,0 +1,69 @@
+STUDYID,DOMAIN,VISITNUM,VISIT,ARMCD,TVSTRL
+AX4471-B-R201,TV,1,SCREENING,,Up to 28 days before randomisation
+AX4471-B-R201,TV,110,CYCLE 1 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,115,CYCLE 1 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,120,CYCLE 2 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,125,CYCLE 2 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,130,CYCLE 3 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,135,CYCLE 3 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,140,CYCLE 4 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,145,CYCLE 4 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,150,CYCLE 5 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,155,CYCLE 5 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,160,CYCLE 6 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,165,CYCLE 6 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,170,CYCLE 7 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,175,CYCLE 7 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,180,CYCLE 8 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,185,CYCLE 8 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,190,CYCLE 9 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,195,CYCLE 9 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,200,CYCLE 10 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,205,CYCLE 10 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,210,CYCLE 11 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,215,CYCLE 11 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,220,CYCLE 12 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,225,CYCLE 12 DAY 29,LOMU,Day 29 of the lomustine cycle
+AX4471-B-R201,TV,230,CYCLE 13 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,240,CYCLE 14 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,250,CYCLE 15 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,260,CYCLE 16 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,270,CYCLE 17 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,280,CYCLE 18 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,290,CYCLE 19 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,300,CYCLE 20 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,310,CYCLE 21 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,320,CYCLE 22 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,330,CYCLE 23 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,340,CYCLE 24 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,350,CYCLE 25 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,360,CYCLE 26 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,370,CYCLE 27 DAY 1,,Start of the treatment cycle
+AX4471-B-R201,TV,2001,TUMOR ASSESSMENT WEEK 8,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2002,TUMOR ASSESSMENT WEEK 16,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2003,TUMOR ASSESSMENT WEEK 24,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2004,TUMOR ASSESSMENT WEEK 32,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2005,TUMOR ASSESSMENT WEEK 40,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2006,TUMOR ASSESSMENT WEEK 48,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2007,TUMOR ASSESSMENT WEEK 56,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2008,TUMOR ASSESSMENT WEEK 64,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2009,TUMOR ASSESSMENT WEEK 72,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2010,TUMOR ASSESSMENT WEEK 80,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,2011,TUMOR ASSESSMENT WEEK 88,,Every 8 weeks (+/- 7 days) from randomisation until progression
+AX4471-B-R201,TV,8000,END OF TREATMENT,,Within 7 days of the decision to stop treatment
+AX4471-B-R201,TV,8100,SAFETY FOLLOW-UP,,30 days after the last dose
+AX4471-B-R201,TV,9001,SURVIVAL FOLLOW-UP 1,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9002,SURVIVAL FOLLOW-UP 2,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9003,SURVIVAL FOLLOW-UP 3,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9004,SURVIVAL FOLLOW-UP 4,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9005,SURVIVAL FOLLOW-UP 5,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9006,SURVIVAL FOLLOW-UP 6,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9007,SURVIVAL FOLLOW-UP 7,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9008,SURVIVAL FOLLOW-UP 8,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9009,SURVIVAL FOLLOW-UP 9,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9010,SURVIVAL FOLLOW-UP 10,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9011,SURVIVAL FOLLOW-UP 11,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9012,SURVIVAL FOLLOW-UP 12,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9013,SURVIVAL FOLLOW-UP 13,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9014,SURVIVAL FOLLOW-UP 14,,"Every 8 weeks after the safety follow-up, by telephone"
+AX4471-B-R201,TV,9015,SURVIVAL FOLLOW-UP 15,,"Every 8 weeks after the safety follow-up, by telephone"
