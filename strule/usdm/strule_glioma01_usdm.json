@@ -1,0 +1,4152 @@
+{
+ "study": {
+  "id": "Study_1",
+  "name": "STRULE-Glioma01",
+  "label": "STRULE-Glioma01",
+  "description": "Fictional study. Built from the SDTM trial design datasets.",
+  "versions": [
+   {
+    "id": "StudyVersion_1",
+    "versionIdentifier": "4",
+    "rationale": "Protocol amendment 3",
+    "documentVersionIds": [
+     "StudyDefinitionDocumentVersion_1"
+    ],
+    "dateValues": [],
+    "amendments": [],
+    "businessTherapeuticAreas": [],
+    "studyIdentifiers": [
+     {
+      "id": "StudyIdentifier_1",
+      "text": "AX4471-B-R201",
+      "scopeId": "Organization_1",
+      "instanceType": "StudyIdentifier"
+     }
+    ],
+    "referenceIdentifiers": [],
+    "studyDesigns": [
+     {
+      "id": "InterventionalStudyDesign_1",
+      "name": "Study Design 1",
+      "label": "STRULE-Glioma01",
+      "rationale": "Rivo-Ect versus lomustine in Fn14-positive recurrent glioblastoma",
+      "studyType": {
+       "id": "Code_151",
+       "code": "C98388",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "INTERVENTIONAL",
+       "instanceType": "Code"
+      },
+      "studyPhase": {
+       "id": "AliasCode_15",
+       "standardCode": {
+        "id": "Code_152",
+        "code": "C15602",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "PHASE III TRIAL",
+        "instanceType": "Code"
+       },
+       "standardCodeAliases": [],
+       "instanceType": "AliasCode"
+      },
+      "model": {
+       "id": "Code_153",
+       "code": "C82639",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "PARALLEL",
+       "instanceType": "Code"
+      },
+      "characteristics": [
+       {
+        "id": "Code_148",
+        "code": "C147145",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "Stratified Randomisation",
+        "instanceType": "Code"
+       },
+       {
+        "id": "Code_149",
+        "code": "C217005",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "Multicentre",
+        "instanceType": "Code"
+       },
+       {
+        "id": "Code_150",
+        "code": "C217007",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "Multiple Countries",
+        "instanceType": "Code"
+       }
+      ],
+      "blindingSchema": {
+       "id": "AliasCode_16",
+       "standardCode": {
+        "id": "Code_154",
+        "code": "C49659",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "OPEN LABEL",
+        "instanceType": "Code"
+       },
+       "standardCodeAliases": [],
+       "instanceType": "AliasCode"
+      },
+      "intentTypes": [
+       {
+        "id": "Code_155",
+        "code": "C49656",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "TREATMENT",
+        "instanceType": "Code"
+       }
+      ],
+      "subTypes": [
+       {
+        "id": "Code_156",
+        "code": "C49666",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "EFFICACY",
+        "instanceType": "Code"
+       },
+       {
+        "id": "Code_157",
+        "code": "C49667",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "SAFETY",
+        "instanceType": "Code"
+       }
+      ],
+      "therapeuticAreas": [],
+      "indications": [
+       {
+        "id": "Indication_1",
+        "name": "GBM",
+        "label": "glioblastoma",
+        "description": "Fn14-positive recurrent glioblastoma",
+        "codes": [
+         {
+          "id": "Code_56",
+          "code": "C71.9",
+          "codeSystem": "ICD-10-CM",
+          "codeSystemVersion": "2025",
+          "decode": "Malignant neoplasm of brain, unspecified",
+          "instanceType": "Code"
+         }
+        ],
+        "isRareDisease": true,
+        "instanceType": "Indication"
+       }
+      ],
+      "studyInterventionIds": [
+       "StudyIntervention_1",
+       "StudyIntervention_2"
+      ],
+      "arms": [
+       {
+        "id": "StudyArm_1",
+        "name": "LOMU",
+        "label": "Lomustine 110 mg/m2 Q6W",
+        "description": "Lomustine 110 mg/m2 Q6W",
+        "type": {
+         "id": "Code_35",
+         "code": "C174267",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Active Comparator Arm",
+         "instanceType": "Code"
+        },
+        "dataOriginDescription": "Data collected from subjects",
+        "dataOriginType": {
+         "id": "Code_36",
+         "code": "C188866",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Data Generated Within Study",
+         "instanceType": "Code"
+        },
+        "populationIds": [],
+        "instanceType": "StudyArm"
+       },
+       {
+        "id": "StudyArm_2",
+        "name": "RIVO",
+        "label": "Rivo-Ect 1.8 mg/kg Q3W",
+        "description": "Rivo-Ect 1.8 mg/kg Q3W",
+        "type": {
+         "id": "Code_37",
+         "code": "C174266",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Experimental Arm",
+         "instanceType": "Code"
+        },
+        "dataOriginDescription": "Data collected from subjects",
+        "dataOriginType": {
+         "id": "Code_38",
+         "code": "C188866",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Data Generated Within Study",
+         "instanceType": "Code"
+        },
+        "populationIds": [],
+        "instanceType": "StudyArm"
+       }
+      ],
+      "epochs": [
+       {
+        "id": "StudyEpoch_1",
+        "name": "Screening",
+        "label": "Screening",
+        "type": {
+         "id": "Code_32",
+         "code": "C202487",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "SCREENING",
+         "instanceType": "Code"
+        },
+        "previousId": null,
+        "nextId": "StudyEpoch_2",
+        "instanceType": "StudyEpoch"
+       },
+       {
+        "id": "StudyEpoch_2",
+        "name": "Treatment",
+        "label": "Treatment",
+        "type": {
+         "id": "Code_33",
+         "code": "C101526",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "TREATMENT",
+         "instanceType": "Code"
+        },
+        "previousId": "StudyEpoch_1",
+        "nextId": "StudyEpoch_3",
+        "instanceType": "StudyEpoch"
+       },
+       {
+        "id": "StudyEpoch_3",
+        "name": "Follow-Up",
+        "label": "Follow-Up",
+        "type": {
+         "id": "Code_34",
+         "code": "C202578",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "FOLLOW-UP",
+         "instanceType": "Code"
+        },
+        "previousId": "StudyEpoch_2",
+        "nextId": null,
+        "instanceType": "StudyEpoch"
+       }
+      ],
+      "elements": [
+       {
+        "id": "StudyElement_1",
+        "name": "SCRN",
+        "label": "Screening",
+        "description": "Screening",
+        "transitionStartRule": {
+         "id": "TransitionRule_1",
+         "name": "SCRN_START",
+         "text": "Informed consent",
+         "instanceType": "TransitionRule"
+        },
+        "studyInterventionIds": [],
+        "instanceType": "StudyElement",
+        "transitionEndRule": {
+         "id": "TransitionRule_2",
+         "name": "SCRN_END",
+         "text": "First dose of study treatment",
+         "instanceType": "TransitionRule"
+        }
+       },
+       {
+        "id": "StudyElement_2",
+        "name": "RIVO",
+        "label": "Rivo-Ect",
+        "description": "Rivo-Ect",
+        "transitionStartRule": {
+         "id": "TransitionRule_3",
+         "name": "RIVO_START",
+         "text": "First dose of rivosumab entectin",
+         "instanceType": "TransitionRule"
+        },
+        "studyInterventionIds": [
+         "StudyIntervention_1"
+        ],
+        "instanceType": "StudyElement",
+        "transitionEndRule": {
+         "id": "TransitionRule_4",
+         "name": "RIVO_END",
+         "text": "Decision to stop study treatment",
+         "instanceType": "TransitionRule"
+        }
+       },
+       {
+        "id": "StudyElement_3",
+        "name": "LOMU",
+        "label": "Lomustine",
+        "description": "Lomustine",
+        "transitionStartRule": {
+         "id": "TransitionRule_5",
+         "name": "LOMU_START",
+         "text": "First dose of lomustine",
+         "instanceType": "TransitionRule"
+        },
+        "studyInterventionIds": [
+         "StudyIntervention_2"
+        ],
+        "instanceType": "StudyElement",
+        "transitionEndRule": {
+         "id": "TransitionRule_6",
+         "name": "LOMU_END",
+         "text": "Decision to stop study treatment",
+         "instanceType": "TransitionRule"
+        }
+       },
+       {
+        "id": "StudyElement_4",
+        "name": "FU",
+        "label": "Follow-up",
+        "description": "Follow-up",
+        "transitionStartRule": {
+         "id": "TransitionRule_7",
+         "name": "FU_START",
+         "text": "Day after the decision to stop study treatment",
+         "instanceType": "TransitionRule"
+        },
+        "studyInterventionIds": [],
+        "instanceType": "StudyElement",
+        "transitionEndRule": {
+         "id": "TransitionRule_8",
+         "name": "FU_END",
+         "text": "Death, withdrawal or end of study",
+         "instanceType": "TransitionRule"
+        }
+       }
+      ],
+      "studyCells": [
+       {
+        "id": "StudyCell_1",
+        "armId": "StudyArm_1",
+        "epochId": "StudyEpoch_1",
+        "elementIds": [
+         "StudyElement_1"
+        ],
+        "instanceType": "StudyCell"
+       },
+       {
+        "id": "StudyCell_2",
+        "armId": "StudyArm_1",
+        "epochId": "StudyEpoch_2",
+        "elementIds": [
+         "StudyElement_3"
+        ],
+        "instanceType": "StudyCell"
+       },
+       {
+        "id": "StudyCell_3",
+        "armId": "StudyArm_1",
+        "epochId": "StudyEpoch_3",
+        "elementIds": [
+         "StudyElement_4"
+        ],
+        "instanceType": "StudyCell"
+       },
+       {
+        "id": "StudyCell_4",
+        "armId": "StudyArm_2",
+        "epochId": "StudyEpoch_1",
+        "elementIds": [
+         "StudyElement_1"
+        ],
+        "instanceType": "StudyCell"
+       },
+       {
+        "id": "StudyCell_5",
+        "armId": "StudyArm_2",
+        "epochId": "StudyEpoch_2",
+        "elementIds": [
+         "StudyElement_2"
+        ],
+        "instanceType": "StudyCell"
+       },
+       {
+        "id": "StudyCell_6",
+        "armId": "StudyArm_2",
+        "epochId": "StudyEpoch_3",
+        "elementIds": [
+         "StudyElement_4"
+        ],
+        "instanceType": "StudyCell"
+       }
+      ],
+      "population": {
+       "id": "StudyDesignPopulation_1",
+       "name": "POP1",
+       "description": "Fn14-positive recurrent glioblastoma",
+       "includesHealthySubjects": false,
+       "plannedEnrollmentNumber": {
+        "id": "Quantity_7",
+        "value": 420.0,
+        "instanceType": "Quantity"
+       },
+       "plannedSex": [
+        {
+         "id": "Code_52",
+         "code": "C20197",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "M",
+         "instanceType": "Code"
+        },
+        {
+         "id": "Code_53",
+         "code": "C16576",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "F",
+         "instanceType": "Code"
+        }
+       ],
+       "plannedAge": {
+        "id": "Range_1",
+        "minValue": {
+         "id": "Quantity_8",
+         "value": 18.0,
+         "instanceType": "Quantity",
+         "unit": {
+          "id": "AliasCode_13",
+          "standardCode": {
+           "id": "Code_54",
+           "code": "C29848",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "YEARS",
+           "instanceType": "Code"
+          },
+          "standardCodeAliases": [],
+          "instanceType": "AliasCode"
+         }
+        },
+        "maxValue": {
+         "id": "Quantity_9",
+         "value": 99.0,
+         "instanceType": "Quantity",
+         "unit": {
+          "id": "AliasCode_14",
+          "standardCode": {
+           "id": "Code_55",
+           "code": "C29848",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "YEARS",
+           "instanceType": "Code"
+          },
+          "standardCodeAliases": [],
+          "instanceType": "AliasCode"
+         }
+        },
+        "isApproximate": false,
+        "instanceType": "Range"
+       },
+       "criterionIds": [
+        "EligibilityCriterion_1",
+        "EligibilityCriterion_2",
+        "EligibilityCriterion_3",
+        "EligibilityCriterion_4",
+        "EligibilityCriterion_5",
+        "EligibilityCriterion_6",
+        "EligibilityCriterion_7",
+        "EligibilityCriterion_8",
+        "EligibilityCriterion_9",
+        "EligibilityCriterion_10",
+        "EligibilityCriterion_11",
+        "EligibilityCriterion_12",
+        "EligibilityCriterion_13"
+       ],
+       "cohorts": [],
+       "instanceType": "StudyDesignPopulation"
+      },
+      "eligibilityCriteria": [
+       {
+        "id": "EligibilityCriterion_1",
+        "name": "INCL01",
+        "label": "Age 18 years or older at consent",
+        "category": {
+         "id": "Code_39",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL01",
+        "criterionItemId": "EligibilityCriterionItem_1",
+        "previousId": null,
+        "nextId": "EligibilityCriterion_2",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_2",
+        "name": "INCL02",
+        "label": "Glioblastoma, IDH-wildtype (WHO CNS5 2021), confirmed by loc",
+        "category": {
+         "id": "Code_40",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL02",
+        "criterionItemId": "EligibilityCriterionItem_2",
+        "previousId": "EligibilityCriterion_1",
+        "nextId": "EligibilityCriterion_3",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_3",
+        "name": "INCL03",
+        "label": "First recurrence after radiotherapy with concurrent and adju",
+        "category": {
+         "id": "Code_41",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL03",
+        "criterionItemId": "EligibilityCriterionItem_3",
+        "previousId": "EligibilityCriterion_2",
+        "nextId": "EligibilityCriterion_4",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_4",
+        "name": "INCL04",
+        "label": "At least one measurable enhancing lesion (10 mm by 10 mm or ",
+        "category": {
+         "id": "Code_42",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL04",
+        "criterionItemId": "EligibilityCriterionItem_4",
+        "previousId": "EligibilityCriterion_3",
+        "nextId": "EligibilityCriterion_5",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_5",
+        "name": "INCL05",
+        "label": "Fn14 IHC 2+ or 3+ in at least 25% of tumour cells by central",
+        "category": {
+         "id": "Code_43",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL05",
+        "criterionItemId": "EligibilityCriterionItem_5",
+        "previousId": "EligibilityCriterion_4",
+        "nextId": "EligibilityCriterion_6",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_6",
+        "name": "INCL06",
+        "label": "Karnofsky performance status 70 or higher",
+        "category": {
+         "id": "Code_44",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL06",
+        "criterionItemId": "EligibilityCriterionItem_6",
+        "previousId": "EligibilityCriterion_5",
+        "nextId": "EligibilityCriterion_7",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_7",
+        "name": "INCL07",
+        "label": "Stable or decreasing dexamethasone dose of 8 mg/day or less ",
+        "category": {
+         "id": "Code_45",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL07",
+        "criterionItemId": "EligibilityCriterionItem_7",
+        "previousId": "EligibilityCriterion_6",
+        "nextId": "EligibilityCriterion_8",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_8",
+        "name": "INCL08",
+        "label": "Adequate bone marrow, liver and kidney function",
+        "category": {
+         "id": "Code_46",
+         "code": "C25532",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "INCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "INCL08",
+        "criterionItemId": "EligibilityCriterionItem_8",
+        "previousId": "EligibilityCriterion_7",
+        "nextId": "EligibilityCriterion_9",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_9",
+        "name": "EXCL01",
+        "label": "Prior bevacizumab or other anti-VEGF therapy",
+        "category": {
+         "id": "Code_47",
+         "code": "C25370",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "EXCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "EXCL01",
+        "criterionItemId": "EligibilityCriterionItem_9",
+        "previousId": "EligibilityCriterion_8",
+        "nextId": "EligibilityCriterion_10",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_10",
+        "name": "EXCL02",
+        "label": "Prior nitrosourea treatment",
+        "category": {
+         "id": "Code_48",
+         "code": "C25370",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "EXCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "EXCL02",
+        "criterionItemId": "EligibilityCriterionItem_10",
+        "previousId": "EligibilityCriterion_9",
+        "nextId": "EligibilityCriterion_11",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_11",
+        "name": "EXCL03",
+        "label": "Peripheral neuropathy grade 2 or higher",
+        "category": {
+         "id": "Code_49",
+         "code": "C25370",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "EXCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "EXCL03",
+        "criterionItemId": "EligibilityCriterionItem_11",
+        "previousId": "EligibilityCriterion_10",
+        "nextId": "EligibilityCriterion_12",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_12",
+        "name": "EXCL04",
+        "label": "Radiotherapy within 12 weeks, unless new enhancement is outs",
+        "category": {
+         "id": "Code_50",
+         "code": "C25370",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "EXCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "EXCL04",
+        "criterionItemId": "EligibilityCriterionItem_12",
+        "previousId": "EligibilityCriterion_11",
+        "nextId": "EligibilityCriterion_13",
+        "instanceType": "EligibilityCriterion"
+       },
+       {
+        "id": "EligibilityCriterion_13",
+        "name": "EXCL05",
+        "label": "Prior treatment with an MMAE-containing antibody-drug conjug",
+        "category": {
+         "id": "Code_51",
+         "code": "C25370",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "EXCLUSION",
+         "instanceType": "Code"
+        },
+        "identifier": "EXCL05",
+        "criterionItemId": "EligibilityCriterionItem_13",
+        "previousId": "EligibilityCriterion_12",
+        "nextId": null,
+        "instanceType": "EligibilityCriterion"
+       }
+      ],
+      "objectives": [
+       {
+        "id": "Objective_1",
+        "name": "OBJ1",
+        "text": "To compare overall survival between rivosumab entectin and lomustine",
+        "level": {
+         "id": "Code_65",
+         "code": "C85826",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Study Primary Objective",
+         "instanceType": "Code"
+        },
+        "endpoints": [
+         {
+          "id": "Endpoint_1",
+          "name": "OS",
+          "label": "overall survival",
+          "text": "Overall survival: time from randomisation to death from any cause",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_57",
+           "code": "C94496",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Primary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         }
+        ],
+        "instanceType": "Objective"
+       },
+       {
+        "id": "Objective_2",
+        "name": "OBJ2",
+        "text": "To compare progression-free survival and objective response by RANO 2.0 (blinded independent central review), and to describe safety and pharmacokinetics",
+        "level": {
+         "id": "Code_66",
+         "code": "C85827",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Study Secondary Objective",
+         "instanceType": "Code"
+        },
+        "endpoints": [
+         {
+          "id": "Endpoint_2",
+          "name": "PFS",
+          "label": "progression-free survival",
+          "text": "PFS by RANO 2.0, blinded independent central review (BICR)",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_58",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_3",
+          "name": "ORR",
+          "label": "objective response rate",
+          "text": "Confirmed objective response by RANO 2.0 (BICR)",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_59",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_4",
+          "name": "DOR",
+          "label": "duration of response",
+          "text": "Duration of response by RANO 2.0 (BICR)",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_60",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_5",
+          "name": "PFSINV",
+          "label": "PFS by investigator",
+          "text": "PFS by investigator (RANO 2.0)",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_61",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_6",
+          "name": "TTD",
+          "label": "time to treatment discontinuation",
+          "text": "Time to treatment discontinuation",
+          "purpose": "Efficacy",
+          "level": {
+           "id": "Code_62",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_7",
+          "name": "AESI",
+          "label": "peripheral neuropathy",
+          "text": "Adjudicated AESIs: peripheral neuropathy; neutropenia with infection (CTCAE v5.0)",
+          "purpose": "Safety",
+          "level": {
+           "id": "Code_63",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         },
+         {
+          "id": "Endpoint_8",
+          "name": "PK",
+          "label": "pharmacokinetics",
+          "text": "Conjugated ADC, total antibody, unconjugated MMAE",
+          "purpose": "Pharmacokinetics",
+          "level": {
+           "id": "Code_64",
+           "code": "C139173",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Secondary Endpoint",
+           "instanceType": "Code"
+          },
+          "instanceType": "Endpoint"
+         }
+        ],
+        "instanceType": "Objective"
+       }
+      ],
+      "estimands": [
+       {
+        "id": "Estimand_1",
+        "name": "EST1",
+        "label": "Primary OS estimand",
+        "populationSummary": "Stratified hazard ratio for overall survival, Rivo-Ect versus lomustine",
+        "analysisPopulationId": "AnalysisPopulation_1",
+        "interventionIds": [
+         "StudyIntervention_1",
+         "StudyIntervention_2"
+        ],
+        "variableOfInterestId": "Endpoint_1",
+        "intercurrentEvents": [
+         {
+          "id": "IntercurrentEvent_1",
+          "name": "CROSSOVER",
+          "text": "Lomustine patients receiving Rivo-Ect after progression (from 1 September 2025)",
+          "strategy": "Treatment policy (IPCW as sensitivity analysis)",
+          "instanceType": "IntercurrentEvent"
+         }
+        ],
+        "instanceType": "Estimand"
+       }
+      ],
+      "analysisPopulations": [
+       {
+        "id": "AnalysisPopulation_1",
+        "name": "FAS",
+        "label": "Full analysis set",
+        "text": "All randomised patients, by randomised arm",
+        "subsetOfIds": [
+         "StudyDesignPopulation_1"
+        ],
+        "instanceType": "AnalysisPopulation"
+       },
+       {
+        "id": "AnalysisPopulation_2",
+        "name": "SAF",
+        "label": "Safety analysis set",
+        "text": "Patients who received any study treatment, by treatment received",
+        "subsetOfIds": [
+         "StudyDesignPopulation_1"
+        ],
+        "instanceType": "AnalysisPopulation"
+       }
+      ],
+      "encounters": [
+       {
+        "id": "Encounter_1",
+        "name": "SCREENING",
+        "label": "Screening",
+        "description": "Up to 28 days before randomisation",
+        "type": {
+         "id": "Code_67",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": null,
+        "nextId": "Encounter_2",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_2",
+        "name": "CYCLE 1 DAY 1",
+        "label": "Cycle 1 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_68",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_1",
+        "nextId": "Encounter_3",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_3",
+        "name": "CYCLE 1 DAY 29",
+        "label": "Cycle 1 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_69",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_2",
+        "nextId": "Encounter_4",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_4",
+        "name": "CYCLE 2 DAY 1",
+        "label": "Cycle 2 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_70",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_3",
+        "nextId": "Encounter_5",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_5",
+        "name": "CYCLE 2 DAY 29",
+        "label": "Cycle 2 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_71",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_4",
+        "nextId": "Encounter_6",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_6",
+        "name": "CYCLE 3 DAY 1",
+        "label": "Cycle 3 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_72",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_5",
+        "nextId": "Encounter_7",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_7",
+        "name": "CYCLE 3 DAY 29",
+        "label": "Cycle 3 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_73",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_6",
+        "nextId": "Encounter_8",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_8",
+        "name": "CYCLE 4 DAY 1",
+        "label": "Cycle 4 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_74",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_7",
+        "nextId": "Encounter_9",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_9",
+        "name": "CYCLE 4 DAY 29",
+        "label": "Cycle 4 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_75",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_8",
+        "nextId": "Encounter_10",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_10",
+        "name": "CYCLE 5 DAY 1",
+        "label": "Cycle 5 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_76",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_9",
+        "nextId": "Encounter_11",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_11",
+        "name": "CYCLE 5 DAY 29",
+        "label": "Cycle 5 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_77",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_10",
+        "nextId": "Encounter_12",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_12",
+        "name": "CYCLE 6 DAY 1",
+        "label": "Cycle 6 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_78",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_11",
+        "nextId": "Encounter_13",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_13",
+        "name": "CYCLE 6 DAY 29",
+        "label": "Cycle 6 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_79",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_12",
+        "nextId": "Encounter_14",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_14",
+        "name": "CYCLE 7 DAY 1",
+        "label": "Cycle 7 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_80",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_13",
+        "nextId": "Encounter_15",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_15",
+        "name": "CYCLE 7 DAY 29",
+        "label": "Cycle 7 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_81",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_14",
+        "nextId": "Encounter_16",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_16",
+        "name": "CYCLE 8 DAY 1",
+        "label": "Cycle 8 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_82",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_15",
+        "nextId": "Encounter_17",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_17",
+        "name": "CYCLE 8 DAY 29",
+        "label": "Cycle 8 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_83",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_16",
+        "nextId": "Encounter_18",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_18",
+        "name": "CYCLE 9 DAY 1",
+        "label": "Cycle 9 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_84",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_17",
+        "nextId": "Encounter_19",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_19",
+        "name": "CYCLE 9 DAY 29",
+        "label": "Cycle 9 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_85",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_18",
+        "nextId": "Encounter_20",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_20",
+        "name": "CYCLE 10 DAY 1",
+        "label": "Cycle 10 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_86",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_19",
+        "nextId": "Encounter_21",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_21",
+        "name": "CYCLE 10 DAY 29",
+        "label": "Cycle 10 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_87",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_20",
+        "nextId": "Encounter_22",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_22",
+        "name": "CYCLE 11 DAY 1",
+        "label": "Cycle 11 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_88",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_21",
+        "nextId": "Encounter_23",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_23",
+        "name": "CYCLE 11 DAY 29",
+        "label": "Cycle 11 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_89",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_22",
+        "nextId": "Encounter_24",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_24",
+        "name": "CYCLE 12 DAY 1",
+        "label": "Cycle 12 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_90",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_23",
+        "nextId": "Encounter_25",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_25",
+        "name": "CYCLE 12 DAY 29",
+        "label": "Cycle 12 Day 29",
+        "description": "Day 29 of the lomustine cycle",
+        "type": {
+         "id": "Code_91",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_24",
+        "nextId": "Encounter_26",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_26",
+        "name": "CYCLE 13 DAY 1",
+        "label": "Cycle 13 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_92",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_25",
+        "nextId": "Encounter_27",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_27",
+        "name": "CYCLE 14 DAY 1",
+        "label": "Cycle 14 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_93",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_26",
+        "nextId": "Encounter_28",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_28",
+        "name": "CYCLE 15 DAY 1",
+        "label": "Cycle 15 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_94",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_27",
+        "nextId": "Encounter_29",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_29",
+        "name": "CYCLE 16 DAY 1",
+        "label": "Cycle 16 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_95",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_28",
+        "nextId": "Encounter_30",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_30",
+        "name": "CYCLE 17 DAY 1",
+        "label": "Cycle 17 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_96",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_29",
+        "nextId": "Encounter_31",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_31",
+        "name": "CYCLE 18 DAY 1",
+        "label": "Cycle 18 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_97",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_30",
+        "nextId": "Encounter_32",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_32",
+        "name": "CYCLE 19 DAY 1",
+        "label": "Cycle 19 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_98",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_31",
+        "nextId": "Encounter_33",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_33",
+        "name": "CYCLE 20 DAY 1",
+        "label": "Cycle 20 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_99",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_32",
+        "nextId": "Encounter_34",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_34",
+        "name": "CYCLE 21 DAY 1",
+        "label": "Cycle 21 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_100",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_33",
+        "nextId": "Encounter_35",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_35",
+        "name": "CYCLE 22 DAY 1",
+        "label": "Cycle 22 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_101",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_34",
+        "nextId": "Encounter_36",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_36",
+        "name": "CYCLE 23 DAY 1",
+        "label": "Cycle 23 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_102",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_35",
+        "nextId": "Encounter_37",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_37",
+        "name": "CYCLE 24 DAY 1",
+        "label": "Cycle 24 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_103",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_36",
+        "nextId": "Encounter_38",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_38",
+        "name": "CYCLE 25 DAY 1",
+        "label": "Cycle 25 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_104",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_37",
+        "nextId": "Encounter_39",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_39",
+        "name": "CYCLE 26 DAY 1",
+        "label": "Cycle 26 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_105",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_38",
+        "nextId": "Encounter_40",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_40",
+        "name": "CYCLE 27 DAY 1",
+        "label": "Cycle 27 Day 1",
+        "description": "Start of the treatment cycle",
+        "type": {
+         "id": "Code_106",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_39",
+        "nextId": "Encounter_41",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_41",
+        "name": "TUMOR ASSESSMENT WEEK 8",
+        "label": "Tumor Assessment Week 8",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_107",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_40",
+        "nextId": "Encounter_42",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_42",
+        "name": "TUMOR ASSESSMENT WEEK 16",
+        "label": "Tumor Assessment Week 16",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_108",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_41",
+        "nextId": "Encounter_43",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_43",
+        "name": "TUMOR ASSESSMENT WEEK 24",
+        "label": "Tumor Assessment Week 24",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_109",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_42",
+        "nextId": "Encounter_44",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_44",
+        "name": "TUMOR ASSESSMENT WEEK 32",
+        "label": "Tumor Assessment Week 32",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_110",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_43",
+        "nextId": "Encounter_45",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_45",
+        "name": "TUMOR ASSESSMENT WEEK 40",
+        "label": "Tumor Assessment Week 40",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_111",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_44",
+        "nextId": "Encounter_46",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_46",
+        "name": "TUMOR ASSESSMENT WEEK 48",
+        "label": "Tumor Assessment Week 48",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_112",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_45",
+        "nextId": "Encounter_47",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_47",
+        "name": "TUMOR ASSESSMENT WEEK 56",
+        "label": "Tumor Assessment Week 56",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_113",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_46",
+        "nextId": "Encounter_48",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_48",
+        "name": "TUMOR ASSESSMENT WEEK 64",
+        "label": "Tumor Assessment Week 64",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_114",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_47",
+        "nextId": "Encounter_49",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_49",
+        "name": "TUMOR ASSESSMENT WEEK 72",
+        "label": "Tumor Assessment Week 72",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_115",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_48",
+        "nextId": "Encounter_50",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_50",
+        "name": "TUMOR ASSESSMENT WEEK 80",
+        "label": "Tumor Assessment Week 80",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_116",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_49",
+        "nextId": "Encounter_51",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_51",
+        "name": "TUMOR ASSESSMENT WEEK 88",
+        "label": "Tumor Assessment Week 88",
+        "description": "Every 8 weeks (+/- 7 days) from randomisation until progression",
+        "type": {
+         "id": "Code_117",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_50",
+        "nextId": "Encounter_52",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_52",
+        "name": "END OF TREATMENT",
+        "label": "End Of Treatment",
+        "description": "Within 7 days of the decision to stop treatment",
+        "type": {
+         "id": "Code_118",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_51",
+        "nextId": "Encounter_53",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_53",
+        "name": "SAFETY FOLLOW-UP",
+        "label": "Safety Follow-Up",
+        "description": "30 days after the last dose",
+        "type": {
+         "id": "Code_119",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_52",
+        "nextId": "Encounter_54",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_54",
+        "name": "SURVIVAL FOLLOW-UP 1",
+        "label": "Survival Follow-Up 1",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_120",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_53",
+        "nextId": "Encounter_55",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_55",
+        "name": "SURVIVAL FOLLOW-UP 2",
+        "label": "Survival Follow-Up 2",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_121",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_54",
+        "nextId": "Encounter_56",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_56",
+        "name": "SURVIVAL FOLLOW-UP 3",
+        "label": "Survival Follow-Up 3",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_122",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_55",
+        "nextId": "Encounter_57",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_57",
+        "name": "SURVIVAL FOLLOW-UP 4",
+        "label": "Survival Follow-Up 4",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_123",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_56",
+        "nextId": "Encounter_58",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_58",
+        "name": "SURVIVAL FOLLOW-UP 5",
+        "label": "Survival Follow-Up 5",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_124",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_57",
+        "nextId": "Encounter_59",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_59",
+        "name": "SURVIVAL FOLLOW-UP 6",
+        "label": "Survival Follow-Up 6",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_125",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_58",
+        "nextId": "Encounter_60",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_60",
+        "name": "SURVIVAL FOLLOW-UP 7",
+        "label": "Survival Follow-Up 7",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_126",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_59",
+        "nextId": "Encounter_61",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_61",
+        "name": "SURVIVAL FOLLOW-UP 8",
+        "label": "Survival Follow-Up 8",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_127",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_60",
+        "nextId": "Encounter_62",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_62",
+        "name": "SURVIVAL FOLLOW-UP 9",
+        "label": "Survival Follow-Up 9",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_128",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_61",
+        "nextId": "Encounter_63",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_63",
+        "name": "SURVIVAL FOLLOW-UP 10",
+        "label": "Survival Follow-Up 10",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_129",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_62",
+        "nextId": "Encounter_64",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_64",
+        "name": "SURVIVAL FOLLOW-UP 11",
+        "label": "Survival Follow-Up 11",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_130",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_63",
+        "nextId": "Encounter_65",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_65",
+        "name": "SURVIVAL FOLLOW-UP 12",
+        "label": "Survival Follow-Up 12",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_131",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_64",
+        "nextId": "Encounter_66",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_66",
+        "name": "SURVIVAL FOLLOW-UP 13",
+        "label": "Survival Follow-Up 13",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_132",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_65",
+        "nextId": "Encounter_67",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_67",
+        "name": "SURVIVAL FOLLOW-UP 14",
+        "label": "Survival Follow-Up 14",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_133",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_66",
+        "nextId": "Encounter_68",
+        "instanceType": "Encounter"
+       },
+       {
+        "id": "Encounter_68",
+        "name": "SURVIVAL FOLLOW-UP 15",
+        "label": "Survival Follow-Up 15",
+        "description": "Every 8 weeks after the safety follow-up, by telephone",
+        "type": {
+         "id": "Code_134",
+         "code": "C25716",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Visit",
+         "instanceType": "Code"
+        },
+        "previousId": "Encounter_67",
+        "nextId": null,
+        "instanceType": "Encounter"
+       }
+      ],
+      "activities": [
+       {
+        "id": "Activity_1",
+        "name": "INFORMED_CONSENT",
+        "label": "Informed Consent",
+        "definedProcedures": [
+         {
+          "id": "Procedure_1",
+          "name": "CONSENT",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_135",
+           "code": "CONSENT",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "consent",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": null,
+        "nextId": "Activity_2",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_2",
+        "name": "ELIGIBILITY",
+        "label": "Eligibility",
+        "definedProcedures": [
+         {
+          "id": "Procedure_2",
+          "name": "ELIGIBILITY_REVIEW",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_136",
+           "code": "ELIGIBILITY_REVIEW",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "eligibility review",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         },
+         {
+          "id": "Procedure_3",
+          "name": "FN14_IHC_CENTRAL",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_137",
+           "code": "FN14_IHC_CENTRAL",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "fn14 ihc central",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_1",
+        "nextId": "Activity_3",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_3",
+        "name": "DOSING",
+        "label": "Dosing",
+        "definedProcedures": [
+         {
+          "id": "Procedure_4",
+          "name": "DOSE_RIVO-ECT",
+          "procedureType": "Administration",
+          "code": {
+           "id": "Code_138",
+           "code": "DOSE_RIVO-ECT",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "dose rivo-ect",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure",
+          "studyInterventionId": "StudyIntervention_1"
+         },
+         {
+          "id": "Procedure_5",
+          "name": "DOSE_LOMUSTINE",
+          "procedureType": "Administration",
+          "code": {
+           "id": "Code_139",
+           "code": "DOSE_LOMUSTINE",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "dose lomustine",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure",
+          "studyInterventionId": "StudyIntervention_2"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_2",
+        "nextId": "Activity_4",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_4",
+        "name": "MRI",
+        "label": "Mri",
+        "definedProcedures": [
+         {
+          "id": "Procedure_6",
+          "name": "MRI_BRAIN",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_140",
+           "code": "MRI_BRAIN",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "mri brain",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_3",
+        "nextId": "Activity_5",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_5",
+        "name": "END_OF_TREATMENT",
+        "label": "End Of Treatment",
+        "definedProcedures": [
+         {
+          "id": "Procedure_7",
+          "name": "EOT_ASSESSMENT",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_141",
+           "code": "EOT_ASSESSMENT",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "eot assessment",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_4",
+        "nextId": "Activity_6",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_6",
+        "name": "SAFETY_FOLLOW_UP",
+        "label": "Safety Follow Up",
+        "definedProcedures": [
+         {
+          "id": "Procedure_8",
+          "name": "SAFETY_CONTACT",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_142",
+           "code": "SAFETY_CONTACT",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "safety contact",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_5",
+        "nextId": "Activity_7",
+        "instanceType": "Activity"
+       },
+       {
+        "id": "Activity_7",
+        "name": "SURVIVAL_STATUS",
+        "label": "Survival Status",
+        "definedProcedures": [
+         {
+          "id": "Procedure_9",
+          "name": "SURVIVAL_CONTACT",
+          "procedureType": "Assessment",
+          "code": {
+           "id": "Code_143",
+           "code": "SURVIVAL_CONTACT",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "survival contact",
+           "instanceType": "Code"
+          },
+          "instanceType": "Procedure"
+         }
+        ],
+        "childIds": [],
+        "previousId": "Activity_6",
+        "nextId": null,
+        "instanceType": "Activity"
+       }
+      ],
+      "scheduleTimelines": [
+       {
+        "id": "ScheduleTimeline_1",
+        "name": "Main Timeline",
+        "label": "Main Timeline",
+        "mainTimeline": true,
+        "entryCondition": "Signed informed consent",
+        "entryId": "ScheduledActivityInstance_1",
+        "exits": [
+         {
+          "id": "ScheduleTimelineExit_1",
+          "instanceType": "ScheduleTimelineExit"
+         }
+        ],
+        "timings": [
+         {
+          "id": "Timing_1",
+          "name": "TIM_ANCHOR",
+          "label": "Cycle 1 Day 1",
+          "type": {
+           "id": "Code_144",
+           "code": "C201358",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Fixed Reference",
+           "instanceType": "Code"
+          },
+          "value": "P0D",
+          "valueLabel": "Day 1",
+          "relativeToFrom": {
+           "id": "Code_145",
+           "code": "C201355",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Start to Start",
+           "instanceType": "Code"
+          },
+          "relativeFromScheduledInstanceId": "ScheduledActivityInstance_2",
+          "instanceType": "Timing"
+         },
+         {
+          "id": "Timing_2",
+          "name": "TIM_1",
+          "label": "Up to 28 days before randomisation",
+          "type": {
+           "id": "Code_146",
+           "code": "C201357",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Before",
+           "instanceType": "Code"
+          },
+          "value": "P28D",
+          "valueLabel": "Up to 28 days before randomisation",
+          "relativeToFrom": {
+           "id": "Code_147",
+           "code": "C201355",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Start to Start",
+           "instanceType": "Code"
+          },
+          "relativeFromScheduledInstanceId": "ScheduledActivityInstance_1",
+          "relativeToScheduledInstanceId": "ScheduledActivityInstance_2",
+          "instanceType": "Timing"
+         }
+        ],
+        "instances": [
+         {
+          "id": "ScheduledActivityInstance_1",
+          "name": "SCREENING",
+          "label": "Screening",
+          "epochId": "StudyEpoch_1",
+          "encounterId": "Encounter_1",
+          "activityIds": [
+           "Activity_1",
+           "Activity_2",
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_2"
+         },
+         {
+          "id": "ScheduledActivityInstance_2",
+          "name": "CYCLE 1 DAY 1",
+          "label": "Cycle 1 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_2",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_3"
+         },
+         {
+          "id": "ScheduledActivityInstance_3",
+          "name": "CYCLE 1 DAY 29",
+          "label": "Cycle 1 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_3",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_4"
+         },
+         {
+          "id": "ScheduledActivityInstance_4",
+          "name": "CYCLE 2 DAY 1",
+          "label": "Cycle 2 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_4",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_5"
+         },
+         {
+          "id": "ScheduledActivityInstance_5",
+          "name": "CYCLE 2 DAY 29",
+          "label": "Cycle 2 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_5",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_6"
+         },
+         {
+          "id": "ScheduledActivityInstance_6",
+          "name": "CYCLE 3 DAY 1",
+          "label": "Cycle 3 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_6",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_7"
+         },
+         {
+          "id": "ScheduledActivityInstance_7",
+          "name": "CYCLE 3 DAY 29",
+          "label": "Cycle 3 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_7",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_8"
+         },
+         {
+          "id": "ScheduledActivityInstance_8",
+          "name": "CYCLE 4 DAY 1",
+          "label": "Cycle 4 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_8",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_9"
+         },
+         {
+          "id": "ScheduledActivityInstance_9",
+          "name": "CYCLE 4 DAY 29",
+          "label": "Cycle 4 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_9",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_10"
+         },
+         {
+          "id": "ScheduledActivityInstance_10",
+          "name": "CYCLE 5 DAY 1",
+          "label": "Cycle 5 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_10",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_11"
+         },
+         {
+          "id": "ScheduledActivityInstance_11",
+          "name": "CYCLE 5 DAY 29",
+          "label": "Cycle 5 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_11",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_12"
+         },
+         {
+          "id": "ScheduledActivityInstance_12",
+          "name": "CYCLE 6 DAY 1",
+          "label": "Cycle 6 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_12",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_13"
+         },
+         {
+          "id": "ScheduledActivityInstance_13",
+          "name": "CYCLE 6 DAY 29",
+          "label": "Cycle 6 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_13",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_14"
+         },
+         {
+          "id": "ScheduledActivityInstance_14",
+          "name": "CYCLE 7 DAY 1",
+          "label": "Cycle 7 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_14",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_15"
+         },
+         {
+          "id": "ScheduledActivityInstance_15",
+          "name": "CYCLE 7 DAY 29",
+          "label": "Cycle 7 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_15",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_16"
+         },
+         {
+          "id": "ScheduledActivityInstance_16",
+          "name": "CYCLE 8 DAY 1",
+          "label": "Cycle 8 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_16",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_17"
+         },
+         {
+          "id": "ScheduledActivityInstance_17",
+          "name": "CYCLE 8 DAY 29",
+          "label": "Cycle 8 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_17",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_18"
+         },
+         {
+          "id": "ScheduledActivityInstance_18",
+          "name": "CYCLE 9 DAY 1",
+          "label": "Cycle 9 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_18",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_19"
+         },
+         {
+          "id": "ScheduledActivityInstance_19",
+          "name": "CYCLE 9 DAY 29",
+          "label": "Cycle 9 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_19",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_20"
+         },
+         {
+          "id": "ScheduledActivityInstance_20",
+          "name": "CYCLE 10 DAY 1",
+          "label": "Cycle 10 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_20",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_21"
+         },
+         {
+          "id": "ScheduledActivityInstance_21",
+          "name": "CYCLE 10 DAY 29",
+          "label": "Cycle 10 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_21",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_22"
+         },
+         {
+          "id": "ScheduledActivityInstance_22",
+          "name": "CYCLE 11 DAY 1",
+          "label": "Cycle 11 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_22",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_23"
+         },
+         {
+          "id": "ScheduledActivityInstance_23",
+          "name": "CYCLE 11 DAY 29",
+          "label": "Cycle 11 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_23",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_24"
+         },
+         {
+          "id": "ScheduledActivityInstance_24",
+          "name": "CYCLE 12 DAY 1",
+          "label": "Cycle 12 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_24",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_25"
+         },
+         {
+          "id": "ScheduledActivityInstance_25",
+          "name": "CYCLE 12 DAY 29",
+          "label": "Cycle 12 Day 29",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_25",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_26"
+         },
+         {
+          "id": "ScheduledActivityInstance_26",
+          "name": "CYCLE 13 DAY 1",
+          "label": "Cycle 13 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_26",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_27"
+         },
+         {
+          "id": "ScheduledActivityInstance_27",
+          "name": "CYCLE 14 DAY 1",
+          "label": "Cycle 14 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_27",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_28"
+         },
+         {
+          "id": "ScheduledActivityInstance_28",
+          "name": "CYCLE 15 DAY 1",
+          "label": "Cycle 15 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_28",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_29"
+         },
+         {
+          "id": "ScheduledActivityInstance_29",
+          "name": "CYCLE 16 DAY 1",
+          "label": "Cycle 16 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_29",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_30"
+         },
+         {
+          "id": "ScheduledActivityInstance_30",
+          "name": "CYCLE 17 DAY 1",
+          "label": "Cycle 17 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_30",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_31"
+         },
+         {
+          "id": "ScheduledActivityInstance_31",
+          "name": "CYCLE 18 DAY 1",
+          "label": "Cycle 18 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_31",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_32"
+         },
+         {
+          "id": "ScheduledActivityInstance_32",
+          "name": "CYCLE 19 DAY 1",
+          "label": "Cycle 19 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_32",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_33"
+         },
+         {
+          "id": "ScheduledActivityInstance_33",
+          "name": "CYCLE 20 DAY 1",
+          "label": "Cycle 20 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_33",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_34"
+         },
+         {
+          "id": "ScheduledActivityInstance_34",
+          "name": "CYCLE 21 DAY 1",
+          "label": "Cycle 21 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_34",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_35"
+         },
+         {
+          "id": "ScheduledActivityInstance_35",
+          "name": "CYCLE 22 DAY 1",
+          "label": "Cycle 22 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_35",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_36"
+         },
+         {
+          "id": "ScheduledActivityInstance_36",
+          "name": "CYCLE 23 DAY 1",
+          "label": "Cycle 23 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_36",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_37"
+         },
+         {
+          "id": "ScheduledActivityInstance_37",
+          "name": "CYCLE 24 DAY 1",
+          "label": "Cycle 24 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_37",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_38"
+         },
+         {
+          "id": "ScheduledActivityInstance_38",
+          "name": "CYCLE 25 DAY 1",
+          "label": "Cycle 25 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_38",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_39"
+         },
+         {
+          "id": "ScheduledActivityInstance_39",
+          "name": "CYCLE 26 DAY 1",
+          "label": "Cycle 26 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_39",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_40"
+         },
+         {
+          "id": "ScheduledActivityInstance_40",
+          "name": "CYCLE 27 DAY 1",
+          "label": "Cycle 27 Day 1",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_40",
+          "activityIds": [
+           "Activity_3"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_41"
+         },
+         {
+          "id": "ScheduledActivityInstance_41",
+          "name": "TUMOR ASSESSMENT WEEK 8",
+          "label": "Tumor Assessment Week 8",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_41",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_42"
+         },
+         {
+          "id": "ScheduledActivityInstance_42",
+          "name": "TUMOR ASSESSMENT WEEK 16",
+          "label": "Tumor Assessment Week 16",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_42",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_43"
+         },
+         {
+          "id": "ScheduledActivityInstance_43",
+          "name": "TUMOR ASSESSMENT WEEK 24",
+          "label": "Tumor Assessment Week 24",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_43",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_44"
+         },
+         {
+          "id": "ScheduledActivityInstance_44",
+          "name": "TUMOR ASSESSMENT WEEK 32",
+          "label": "Tumor Assessment Week 32",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_44",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_45"
+         },
+         {
+          "id": "ScheduledActivityInstance_45",
+          "name": "TUMOR ASSESSMENT WEEK 40",
+          "label": "Tumor Assessment Week 40",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_45",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_46"
+         },
+         {
+          "id": "ScheduledActivityInstance_46",
+          "name": "TUMOR ASSESSMENT WEEK 48",
+          "label": "Tumor Assessment Week 48",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_46",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_47"
+         },
+         {
+          "id": "ScheduledActivityInstance_47",
+          "name": "TUMOR ASSESSMENT WEEK 56",
+          "label": "Tumor Assessment Week 56",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_47",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_48"
+         },
+         {
+          "id": "ScheduledActivityInstance_48",
+          "name": "TUMOR ASSESSMENT WEEK 64",
+          "label": "Tumor Assessment Week 64",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_48",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_49"
+         },
+         {
+          "id": "ScheduledActivityInstance_49",
+          "name": "TUMOR ASSESSMENT WEEK 72",
+          "label": "Tumor Assessment Week 72",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_49",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_50"
+         },
+         {
+          "id": "ScheduledActivityInstance_50",
+          "name": "TUMOR ASSESSMENT WEEK 80",
+          "label": "Tumor Assessment Week 80",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_50",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_51"
+         },
+         {
+          "id": "ScheduledActivityInstance_51",
+          "name": "TUMOR ASSESSMENT WEEK 88",
+          "label": "Tumor Assessment Week 88",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_51",
+          "activityIds": [
+           "Activity_4"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_52"
+         },
+         {
+          "id": "ScheduledActivityInstance_52",
+          "name": "END OF TREATMENT",
+          "label": "End Of Treatment",
+          "epochId": "StudyEpoch_2",
+          "encounterId": "Encounter_52",
+          "activityIds": [
+           "Activity_5"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_53"
+         },
+         {
+          "id": "ScheduledActivityInstance_53",
+          "name": "SAFETY FOLLOW-UP",
+          "label": "Safety Follow-Up",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_53",
+          "activityIds": [
+           "Activity_6"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_54"
+         },
+         {
+          "id": "ScheduledActivityInstance_54",
+          "name": "SURVIVAL FOLLOW-UP 1",
+          "label": "Survival Follow-Up 1",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_54",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_55"
+         },
+         {
+          "id": "ScheduledActivityInstance_55",
+          "name": "SURVIVAL FOLLOW-UP 2",
+          "label": "Survival Follow-Up 2",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_55",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_56"
+         },
+         {
+          "id": "ScheduledActivityInstance_56",
+          "name": "SURVIVAL FOLLOW-UP 3",
+          "label": "Survival Follow-Up 3",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_56",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_57"
+         },
+         {
+          "id": "ScheduledActivityInstance_57",
+          "name": "SURVIVAL FOLLOW-UP 4",
+          "label": "Survival Follow-Up 4",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_57",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_58"
+         },
+         {
+          "id": "ScheduledActivityInstance_58",
+          "name": "SURVIVAL FOLLOW-UP 5",
+          "label": "Survival Follow-Up 5",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_58",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_59"
+         },
+         {
+          "id": "ScheduledActivityInstance_59",
+          "name": "SURVIVAL FOLLOW-UP 6",
+          "label": "Survival Follow-Up 6",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_59",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_60"
+         },
+         {
+          "id": "ScheduledActivityInstance_60",
+          "name": "SURVIVAL FOLLOW-UP 7",
+          "label": "Survival Follow-Up 7",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_60",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_61"
+         },
+         {
+          "id": "ScheduledActivityInstance_61",
+          "name": "SURVIVAL FOLLOW-UP 8",
+          "label": "Survival Follow-Up 8",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_61",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_62"
+         },
+         {
+          "id": "ScheduledActivityInstance_62",
+          "name": "SURVIVAL FOLLOW-UP 9",
+          "label": "Survival Follow-Up 9",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_62",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_63"
+         },
+         {
+          "id": "ScheduledActivityInstance_63",
+          "name": "SURVIVAL FOLLOW-UP 10",
+          "label": "Survival Follow-Up 10",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_63",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_64"
+         },
+         {
+          "id": "ScheduledActivityInstance_64",
+          "name": "SURVIVAL FOLLOW-UP 11",
+          "label": "Survival Follow-Up 11",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_64",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_65"
+         },
+         {
+          "id": "ScheduledActivityInstance_65",
+          "name": "SURVIVAL FOLLOW-UP 12",
+          "label": "Survival Follow-Up 12",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_65",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_66"
+         },
+         {
+          "id": "ScheduledActivityInstance_66",
+          "name": "SURVIVAL FOLLOW-UP 13",
+          "label": "Survival Follow-Up 13",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_66",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_67"
+         },
+         {
+          "id": "ScheduledActivityInstance_67",
+          "name": "SURVIVAL FOLLOW-UP 14",
+          "label": "Survival Follow-Up 14",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_67",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "defaultConditionId": "ScheduledActivityInstance_68"
+         },
+         {
+          "id": "ScheduledActivityInstance_68",
+          "name": "SURVIVAL FOLLOW-UP 15",
+          "label": "Survival Follow-Up 15",
+          "epochId": "StudyEpoch_3",
+          "encounterId": "Encounter_68",
+          "activityIds": [
+           "Activity_7"
+          ],
+          "instanceType": "ScheduledActivityInstance",
+          "timelineExitId": "ScheduleTimelineExit_1"
+         }
+        ],
+        "plannedDuration": {
+         "id": "Duration_3",
+         "text": "Event-driven; final OS analysis about 9 months after the last patient is randomised",
+         "durationWillVary": true,
+         "instanceType": "Duration",
+         "reasonDurationWillVary": "Event-driven: follow-up continues until death or the final analysis"
+        },
+        "instanceType": "ScheduleTimeline"
+       }
+      ],
+      "instanceType": "InterventionalStudyDesign"
+     }
+    ],
+    "titles": [
+     {
+      "id": "StudyTitle_1",
+      "text": "STRULE-Glioma01",
+      "type": {
+       "id": "Code_2",
+       "code": "C207646",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Study Acronym",
+       "instanceType": "Code"
+      },
+      "instanceType": "StudyTitle"
+     },
+     {
+      "id": "StudyTitle_2",
+      "text": "Rivo-Ect versus lomustine in Fn14-positive recurrent glioblastoma",
+      "type": {
+       "id": "Code_3",
+       "code": "C207615",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Brief Study Title",
+       "instanceType": "Code"
+      },
+      "instanceType": "StudyTitle"
+     },
+     {
+      "id": "StudyTitle_3",
+      "text": "A Phase 3, randomised, open-label study of rivosumab entectin (AX4471), an anti-Fn14 antibody-drug conjugate, versus lomustine in Fn14-positive IDH-wildtype glioblastoma at first recurrence (STRULE-Glioma01)",
+      "type": {
+       "id": "Code_4",
+       "code": "C207616",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Official Study Title",
+       "instanceType": "Code"
+      },
+      "instanceType": "StudyTitle"
+     }
+    ],
+    "eligibilityCriterionItems": [
+     {
+      "id": "EligibilityCriterionItem_1",
+      "name": "INCL01",
+      "text": "Age 18 years or older at consent",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_2",
+      "name": "INCL02",
+      "text": "Glioblastoma, IDH-wildtype (WHO CNS5 2021), confirmed by local pathology",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_3",
+      "name": "INCL03",
+      "text": "First recurrence after radiotherapy with concurrent and adjuvant temozolomide",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_4",
+      "name": "INCL04",
+      "text": "At least one measurable enhancing lesion (10 mm by 10 mm or larger) on MRI within 14 days of randomisation",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_5",
+      "name": "INCL05",
+      "text": "Fn14 IHC 2+ or 3+ in at least 25% of tumour cells by central laboratory",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_6",
+      "name": "INCL06",
+      "text": "Karnofsky performance status 70 or higher",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_7",
+      "name": "INCL07",
+      "text": "Stable or decreasing dexamethasone dose of 8 mg/day or less for 5 days before baseline MRI",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_8",
+      "name": "INCL08",
+      "text": "Adequate bone marrow, liver and kidney function",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_9",
+      "name": "EXCL01",
+      "text": "Prior bevacizumab or other anti-VEGF therapy",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_10",
+      "name": "EXCL02",
+      "text": "Prior nitrosourea treatment",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_11",
+      "name": "EXCL03",
+      "text": "Peripheral neuropathy grade 2 or higher",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_12",
+      "name": "EXCL04",
+      "text": "Radiotherapy within 12 weeks, unless new enhancement is outside the radiation field",
+      "instanceType": "EligibilityCriterionItem"
+     },
+     {
+      "id": "EligibilityCriterionItem_13",
+      "name": "EXCL05",
+      "text": "Prior treatment with an MMAE-containing antibody-drug conjugate",
+      "instanceType": "EligibilityCriterionItem"
+     }
+    ],
+    "narrativeContentItems": [
+     {
+      "id": "NarrativeContentItem_1",
+      "name": "NCI_1",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>A Phase 3, randomised, open-label study of rivosumab entectin (AX4471), an anti-Fn14 antibody-drug conjugate, versus lomustine in Fn14-positive IDH-wildtype glioblastoma at first recurrence (STRULE-Glioma01). Planned 420 participants; countries: USA, GBR, IRL, DEU, FRA, ITA, ESP, NLD, BEL, POL, CAN, AUS.</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_2",
+      "name": "NCI_4.2",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Randomised (allocation to the experimental arm 0.5), stratified by: MGMT promoter methylation status (methylated, unmethylated, unknown); Karnofsky performance status (90 to 100, 70 to 80).</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_3",
+      "name": "NCI_8.1",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>MRI every 8 weeks from randomisation until progression by BICR (RANO 2.0).</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_4",
+      "name": "NCI_9.1",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>From 1 September 2025 (amendment 3), lomustine patients with progression confirmed by BICR may receive Rivo-Ect 1.8 mg/kg every 3 weeks, after the DSMB review of the interim analysis.</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_5",
+      "name": "NCI_10.1",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>About 420 patients; 285 deaths give 90% power at two-sided 0.05.</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_6",
+      "name": "NCI_10.2",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>One OS interim after about 200 deaths; efficacy boundary two-sided p &lt; 0.001 (Haybittle-Peto).</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_7",
+      "name": "NCI_10.3",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Stratified log-rank test and stratified Cox model for OS; fixed testing sequence OS, then PFS, then ORR.</p></div>",
+      "instanceType": "NarrativeContentItem"
+     },
+     {
+      "id": "NarrativeContentItem_8",
+      "name": "NCI_11",
+      "text": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>About 60 sites in 12 countries; about 25 months of recruitment.</p></div>",
+      "instanceType": "NarrativeContentItem"
+     }
+    ],
+    "abbreviations": [
+     {
+      "id": "Abbreviation_1",
+      "abbreviatedText": "Rivo-Ect",
+      "expandedText": "rivosumab entectin",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_2",
+      "abbreviatedText": "ADC",
+      "expandedText": "antibody-drug conjugate",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_3",
+      "abbreviatedText": "Fn14",
+      "expandedText": "fibroblast growth factor-inducible 14 (TNFRSF12A)",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_4",
+      "abbreviatedText": "MMAE",
+      "expandedText": "monomethyl auristatin E",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_5",
+      "abbreviatedText": "GBM",
+      "expandedText": "glioblastoma",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_6",
+      "abbreviatedText": "OS",
+      "expandedText": "overall survival",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_7",
+      "abbreviatedText": "PFS",
+      "expandedText": "progression-free survival",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_8",
+      "abbreviatedText": "ORR",
+      "expandedText": "objective response rate",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_9",
+      "abbreviatedText": "BICR",
+      "expandedText": "blinded independent central review",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_10",
+      "abbreviatedText": "RANO",
+      "expandedText": "Response Assessment in Neuro-Oncology",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_11",
+      "abbreviatedText": "KPS",
+      "expandedText": "Karnofsky performance status",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_12",
+      "abbreviatedText": "MGMT",
+      "expandedText": "O6-methylguanine-DNA methyltransferase",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_13",
+      "abbreviatedText": "IPCW",
+      "expandedText": "inverse probability of censoring weighting",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_14",
+      "abbreviatedText": "AESI",
+      "expandedText": "adverse event of special interest",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_15",
+      "abbreviatedText": "DSMB",
+      "expandedText": "data and safety monitoring board",
+      "instanceType": "Abbreviation"
+     },
+     {
+      "id": "Abbreviation_16",
+      "abbreviatedText": "TTD",
+      "expandedText": "time to treatment discontinuation",
+      "instanceType": "Abbreviation"
+     }
+    ],
+    "roles": [
+     {
+      "id": "StudyRole_1",
+      "name": "SPONSOR",
+      "label": "Sponsor",
+      "code": {
+       "id": "Code_163",
+       "code": "C70793",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Sponsor",
+       "instanceType": "Code"
+      },
+      "appliesToIds": [
+       "StudyVersion_1"
+      ],
+      "organizationIds": [
+       "Organization_1"
+      ],
+      "assignedPersons": [],
+      "instanceType": "StudyRole"
+     }
+    ],
+    "organizations": [
+     {
+      "id": "Organization_1",
+      "name": "SPERRIN",
+      "label": "Sperrin Biologics",
+      "type": {
+       "id": "Code_1",
+       "code": "C54149",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Pharmaceutical Company",
+       "instanceType": "Code"
+      },
+      "identifierScheme": "SPONSOR",
+      "identifier": "SPERRIN",
+      "instanceType": "Organization"
+     }
+    ],
+    "studyInterventions": [
+     {
+      "id": "StudyIntervention_1",
+      "name": "RIVO-ECT",
+      "label": "Rivo-Ect",
+      "description": "rivosumab entectin (AX4471, AX-4471b)",
+      "role": {
+       "id": "Code_23",
+       "code": "C41161",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Experimental Intervention",
+       "instanceType": "Code"
+      },
+      "type": {
+       "id": "Code_24",
+       "code": "C1909",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "DRUG",
+       "instanceType": "Code"
+      },
+      "codes": [
+       {
+        "id": "Code_25",
+        "code": "AX4471",
+        "codeSystem": "SPONSOR",
+        "codeSystemVersion": "1",
+        "decode": "rivosumab entectin",
+        "instanceType": "Code"
+       },
+       {
+        "id": "Code_26",
+        "code": "AX-4471b",
+        "codeSystem": "SPONSOR",
+        "codeSystemVersion": "1",
+        "decode": "Rivo-Ect",
+        "instanceType": "Code"
+       }
+      ],
+      "administrations": [
+       {
+        "id": "Administration_1",
+        "name": "RIVO-ECT_ADM",
+        "description": "1.8 mg/kg IV over 30 minutes on day 1 of each 3-week cycle; reduce to 1.4 then 1.1 mg/kg; hold for grade 2 peripheral neuropathy",
+        "duration": {
+         "id": "Duration_1",
+         "text": "Until progression or unacceptable toxicity",
+         "durationWillVary": true,
+         "instanceType": "Duration",
+         "reasonDurationWillVary": "Treatment continues until progression or unacceptable toxicity"
+        },
+        "route": {
+         "id": "AliasCode_7",
+         "standardCode": {
+          "id": "Code_20",
+          "code": "C38276",
+          "codeSystem": "http://www.cdisc.org",
+          "codeSystemVersion": "2026-03-27",
+          "decode": "INTRAVENOUS",
+          "instanceType": "Code"
+         },
+         "standardCodeAliases": [],
+         "instanceType": "AliasCode"
+        },
+        "frequency": {
+         "id": "AliasCode_8",
+         "standardCode": {
+          "id": "Code_21",
+          "code": "C64535",
+          "codeSystem": "http://www.cdisc.org",
+          "codeSystemVersion": "2026-03-27",
+          "decode": "EVERY 3 WEEKS",
+          "instanceType": "Code"
+         },
+         "standardCodeAliases": [],
+         "instanceType": "AliasCode"
+        },
+        "dose": {
+         "id": "Quantity_5",
+         "value": 1.8,
+         "instanceType": "Quantity",
+         "unit": {
+          "id": "AliasCode_9",
+          "standardCode": {
+           "id": "Code_22",
+           "code": "C67401",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "mg/kg",
+           "instanceType": "Code"
+          },
+          "standardCodeAliases": [],
+          "instanceType": "AliasCode"
+         }
+        },
+        "administrableProductId": "AdministrableProduct_1",
+        "instanceType": "Administration"
+       }
+      ],
+      "instanceType": "StudyIntervention"
+     },
+     {
+      "id": "StudyIntervention_2",
+      "name": "LOMUSTINE",
+      "label": "Lomustine",
+      "description": "lomustine",
+      "role": {
+       "id": "Code_30",
+       "code": "C68609",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Active Comparator",
+       "instanceType": "Code"
+      },
+      "type": {
+       "id": "Code_31",
+       "code": "C1909",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "DRUG",
+       "instanceType": "Code"
+      },
+      "codes": [],
+      "administrations": [
+       {
+        "id": "Administration_2",
+        "name": "LOMUSTINE_ADM",
+        "description": "110 mg/m2 orally every 6 weeks",
+        "duration": {
+         "id": "Duration_2",
+         "text": "Until progression or unacceptable toxicity",
+         "durationWillVary": true,
+         "instanceType": "Duration",
+         "reasonDurationWillVary": "Treatment continues until progression or unacceptable toxicity"
+        },
+        "route": {
+         "id": "AliasCode_10",
+         "standardCode": {
+          "id": "Code_27",
+          "code": "C38288",
+          "codeSystem": "http://www.cdisc.org",
+          "codeSystemVersion": "2026-03-27",
+          "decode": "ORAL",
+          "instanceType": "Code"
+         },
+         "standardCodeAliases": [],
+         "instanceType": "AliasCode"
+        },
+        "frequency": {
+         "id": "AliasCode_11",
+         "standardCode": {
+          "id": "Code_28",
+          "code": "C89788",
+          "codeSystem": "http://www.cdisc.org",
+          "codeSystemVersion": "2026-03-27",
+          "decode": "EVERY 6 WEEKS",
+          "instanceType": "Code"
+         },
+         "standardCodeAliases": [],
+         "instanceType": "AliasCode"
+        },
+        "dose": {
+         "id": "Quantity_6",
+         "value": 110.0,
+         "instanceType": "Quantity",
+         "unit": {
+          "id": "AliasCode_12",
+          "standardCode": {
+           "id": "Code_29",
+           "code": "C67402",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "mg/m2",
+           "instanceType": "Code"
+          },
+          "standardCodeAliases": [],
+          "instanceType": "AliasCode"
+         }
+        },
+        "administrableProductId": "AdministrableProduct_2",
+        "instanceType": "Administration"
+       }
+      ],
+      "instanceType": "StudyIntervention"
+     }
+    ],
+    "administrableProducts": [
+     {
+      "id": "AdministrableProduct_1",
+      "name": "RIVO-ECT-IV",
+      "label": "Rivo-Ect powder for solution for infusion",
+      "description": "Rivosumab entectin: humanised IgG1 against Fn14 (TNFRSF12A), cleavable valine-citrulline linker, MMAE payload",
+      "administrableDoseForm": {
+       "id": "AliasCode_4",
+       "standardCode": {
+        "id": "Code_13",
+        "code": "C42957",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION",
+        "instanceType": "Code"
+       },
+       "standardCodeAliases": [],
+       "instanceType": "AliasCode"
+      },
+      "productDesignation": {
+       "id": "Code_14",
+       "code": "C202579",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "IMP",
+       "instanceType": "Code"
+      },
+      "identifiers": [],
+      "ingredients": [
+       {
+        "id": "Ingredient_1",
+        "role": {
+         "id": "Code_7",
+         "code": "Antibody",
+         "codeSystem": "SPONSOR",
+         "codeSystemVersion": "1",
+         "decode": "Antibody",
+         "instanceType": "Code"
+        },
+        "substance": {
+         "id": "Substance_1",
+         "name": "RIVOSUMAB",
+         "label": "rivosumab",
+         "description": "Humanised IgG1 against Fn14 (TNFRSF12A)",
+         "codes": [
+          {
+           "id": "Code_5",
+           "code": "TNFRSF12A",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "Fn14",
+           "instanceType": "Code"
+          }
+         ],
+         "strengths": [
+          {
+           "id": "Strength_1",
+           "name": "100 mg per vial (invented)",
+           "numerator": {
+            "id": "Quantity_1",
+            "value": 100.0,
+            "instanceType": "Quantity",
+            "unit": {
+             "id": "AliasCode_1",
+             "standardCode": {
+              "id": "Code_6",
+              "code": "C28253",
+              "codeSystem": "http://www.cdisc.org",
+              "codeSystemVersion": "2026-03-27",
+              "decode": "mg",
+              "instanceType": "Code"
+             },
+             "standardCodeAliases": [],
+             "instanceType": "AliasCode"
+            }
+           },
+           "instanceType": "Strength"
+          }
+         ],
+         "instanceType": "Substance"
+        },
+        "instanceType": "Ingredient"
+       },
+       {
+        "id": "Ingredient_2",
+        "role": {
+         "id": "Code_9",
+         "code": "Linker",
+         "codeSystem": "SPONSOR",
+         "codeSystemVersion": "1",
+         "decode": "Linker",
+         "instanceType": "Code"
+        },
+        "substance": {
+         "id": "Substance_2",
+         "name": "VC-LINKER",
+         "label": "valine-citrulline linker",
+         "description": "Cleavable dipeptide linker",
+         "codes": [],
+         "strengths": [
+          {
+           "id": "Strength_2",
+           "name": "4 per antibody",
+           "numerator": {
+            "id": "Quantity_2",
+            "value": 4.0,
+            "instanceType": "Quantity",
+            "unit": {
+             "id": "AliasCode_2",
+             "standardCode": {
+              "id": "Code_8",
+              "code": "C44256",
+              "codeSystem": "http://www.cdisc.org",
+              "codeSystemVersion": "2026-03-27",
+              "decode": "RATIO",
+              "instanceType": "Code"
+             },
+             "standardCodeAliases": [],
+             "instanceType": "AliasCode"
+            }
+           },
+           "instanceType": "Strength"
+          }
+         ],
+         "instanceType": "Substance"
+        },
+        "instanceType": "Ingredient"
+       },
+       {
+        "id": "Ingredient_3",
+        "role": {
+         "id": "Code_12",
+         "code": "Payload",
+         "codeSystem": "SPONSOR",
+         "codeSystemVersion": "1",
+         "decode": "Payload",
+         "instanceType": "Code"
+        },
+        "substance": {
+         "id": "Substance_3",
+         "name": "MMAE",
+         "label": "monomethyl auristatin E",
+         "description": "Microtubule inhibitor payload",
+         "codes": [
+          {
+           "id": "Code_10",
+           "code": "MMAE",
+           "codeSystem": "SPONSOR",
+           "codeSystemVersion": "1",
+           "decode": "MMAE",
+           "instanceType": "Code"
+          }
+         ],
+         "strengths": [
+          {
+           "id": "Strength_3",
+           "name": "DAR 4",
+           "numerator": {
+            "id": "Quantity_3",
+            "value": 4.0,
+            "instanceType": "Quantity",
+            "unit": {
+             "id": "AliasCode_3",
+             "standardCode": {
+              "id": "Code_11",
+              "code": "C44256",
+              "codeSystem": "http://www.cdisc.org",
+              "codeSystemVersion": "2026-03-27",
+              "decode": "RATIO",
+              "instanceType": "Code"
+             },
+             "standardCodeAliases": [],
+             "instanceType": "AliasCode"
+            }
+           },
+           "instanceType": "Strength"
+          }
+         ],
+         "instanceType": "Substance"
+        },
+        "instanceType": "Ingredient"
+       }
+      ],
+      "instanceType": "AdministrableProduct",
+      "pharmacologicClass": {
+       "id": "Code_15",
+       "code": "ADC",
+       "codeSystem": "SPONSOR",
+       "codeSystemVersion": "1",
+       "decode": "antibody-drug conjugate",
+       "instanceType": "Code"
+      }
+     },
+     {
+      "id": "AdministrableProduct_2",
+      "name": "LOMUSTINE-PO",
+      "label": "Lomustine capsules",
+      "description": "",
+      "administrableDoseForm": {
+       "id": "AliasCode_6",
+       "standardCode": {
+        "id": "Code_18",
+        "code": "C25158",
+        "codeSystem": "http://www.cdisc.org",
+        "codeSystemVersion": "2026-03-27",
+        "decode": "CAPSULE",
+        "instanceType": "Code"
+       },
+       "standardCodeAliases": [],
+       "instanceType": "AliasCode"
+      },
+      "productDesignation": {
+       "id": "Code_19",
+       "code": "C202579",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "IMP",
+       "instanceType": "Code"
+      },
+      "identifiers": [],
+      "ingredients": [
+       {
+        "id": "Ingredient_4",
+        "role": {
+         "id": "Code_17",
+         "code": "Active",
+         "codeSystem": "SPONSOR",
+         "codeSystemVersion": "1",
+         "decode": "Active",
+         "instanceType": "Code"
+        },
+        "substance": {
+         "id": "Substance_4",
+         "name": "LOMUSTINE",
+         "label": "lomustine",
+         "description": "Nitrosourea",
+         "codes": [],
+         "strengths": [
+          {
+           "id": "Strength_4",
+           "name": "40 mg capsule (invented)",
+           "numerator": {
+            "id": "Quantity_4",
+            "value": 40.0,
+            "instanceType": "Quantity",
+            "unit": {
+             "id": "AliasCode_5",
+             "standardCode": {
+              "id": "Code_16",
+              "code": "C28253",
+              "codeSystem": "http://www.cdisc.org",
+              "codeSystemVersion": "2026-03-27",
+              "decode": "mg",
+              "instanceType": "Code"
+             },
+             "standardCodeAliases": [],
+             "instanceType": "AliasCode"
+            }
+           },
+           "instanceType": "Strength"
+          }
+         ],
+         "instanceType": "Substance"
+        },
+        "instanceType": "Ingredient"
+       }
+      ],
+      "instanceType": "AdministrableProduct"
+     }
+    ],
+    "medicalDevices": [],
+    "productOrganizationRoles": [],
+    "biomedicalConcepts": [],
+    "bcCategories": [],
+    "bcSurrogates": [],
+    "dictionaries": [],
+    "conditions": [],
+    "instanceType": "StudyVersion"
+   }
+  ],
+  "documentedBy": [
+   {
+    "id": "StudyDefinitionDocument_1",
+    "name": "Protocol AX4471-B-R201",
+    "language": {
+     "id": "Code_161",
+     "code": "en",
+     "codeSystem": "ISO",
+     "codeSystemVersion": "1",
+     "decode": "English",
+     "instanceType": "Code"
+    },
+    "type": {
+     "id": "Code_162",
+     "code": "C70817",
+     "codeSystem": "http://www.cdisc.org",
+     "codeSystemVersion": "2026-03-27",
+     "decode": "Protocol",
+     "instanceType": "Code"
+    },
+    "templateName": "SPERRIN",
+    "versions": [
+     {
+      "id": "StudyDefinitionDocumentVersion_1",
+      "version": "4.0 (amendment 3)",
+      "status": {
+       "id": "Code_160",
+       "code": "C25508",
+       "codeSystem": "http://www.cdisc.org",
+       "codeSystemVersion": "2026-03-27",
+       "decode": "Final",
+       "instanceType": "Code"
+      },
+      "dateValues": [
+       {
+        "id": "GovernanceDate_1",
+        "name": "P_EFF",
+        "label": "Protocol amendment 3",
+        "type": {
+         "id": "Code_158",
+         "code": "C215663",
+         "codeSystem": "http://www.cdisc.org",
+         "codeSystemVersion": "2026-03-27",
+         "decode": "Effective Date",
+         "instanceType": "Code"
+        },
+        "dateValue": "2025-08-28",
+        "geographicScopes": [
+         {
+          "id": "GeographicScope_1",
+          "type": {
+           "id": "Code_159",
+           "code": "C68846",
+           "codeSystem": "http://www.cdisc.org",
+           "codeSystemVersion": "2026-03-27",
+           "decode": "Global",
+           "instanceType": "Code"
+          },
+          "instanceType": "GeographicScope"
+         }
+        ],
+        "instanceType": "GovernanceDate"
+       }
+      ],
+      "contents": [
+       {
+        "id": "NarrativeContent_1",
+        "name": "NC_1",
+        "sectionNumber": "1",
+        "sectionTitle": "Synopsis",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_1",
+        "previousId": null,
+        "nextId": "NarrativeContent_2",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_2",
+        "name": "NC_4.2",
+        "sectionNumber": "4.2",
+        "sectionTitle": "Randomisation and stratification",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_2",
+        "previousId": "NarrativeContent_1",
+        "nextId": "NarrativeContent_3",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_3",
+        "name": "NC_8.1",
+        "sectionNumber": "8.1",
+        "sectionTitle": "Tumour assessment",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_3",
+        "previousId": "NarrativeContent_2",
+        "nextId": "NarrativeContent_4",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_4",
+        "name": "NC_9.1",
+        "sectionNumber": "9.1",
+        "sectionTitle": "Crossover",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_4",
+        "previousId": "NarrativeContent_3",
+        "nextId": "NarrativeContent_5",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_5",
+        "name": "NC_10.1",
+        "sectionNumber": "10.1",
+        "sectionTitle": "Sample size",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_5",
+        "previousId": "NarrativeContent_4",
+        "nextId": "NarrativeContent_6",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_6",
+        "name": "NC_10.2",
+        "sectionNumber": "10.2",
+        "sectionTitle": "Interim analysis",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_6",
+        "previousId": "NarrativeContent_5",
+        "nextId": "NarrativeContent_7",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_7",
+        "name": "NC_10.3",
+        "sectionNumber": "10.3",
+        "sectionTitle": "Statistical methods",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_7",
+        "previousId": "NarrativeContent_6",
+        "nextId": "NarrativeContent_8",
+        "instanceType": "NarrativeContent"
+       },
+       {
+        "id": "NarrativeContent_8",
+        "name": "NC_11",
+        "sectionNumber": "11",
+        "sectionTitle": "Sites",
+        "displaySectionNumber": true,
+        "displaySectionTitle": true,
+        "childIds": [],
+        "contentItemId": "NarrativeContentItem_8",
+        "previousId": "NarrativeContent_7",
+        "nextId": null,
+        "instanceType": "NarrativeContent"
+       }
+      ],
+      "instanceType": "StudyDefinitionDocumentVersion"
+     }
+    ],
+    "instanceType": "StudyDefinitionDocument"
+   }
+  ],
+  "instanceType": "Study"
+ },
+ "usdmVersion": "4.0.0",
+ "systemName": "tsumoru tdm_to_usdm.py",
+ "systemVersion": "0.2"
+}
