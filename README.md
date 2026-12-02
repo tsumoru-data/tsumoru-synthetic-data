@@ -27,8 +27,9 @@ directly in SAS, R and Python. An R data package (`tsumorudata`) with every
 dataset as a ready-made object is planned.
 
 Layout: `strule/` and `shaun/` each hold `sdtm/`, `adam/` (with `xpt/`, `json/`,
-`csv/` and `define.xml`), `submission/` (eCTD-style package with the
-documents) and `docs/`. `rwd/` holds the OMOP databases as CSV.
+`csv/` and `define.xml`), `usdm/` (the protocol design as CDISC USDM 4.0 JSON),
+`submission/` (eCTD-style package with the documents) and `docs/`. `rwd/` holds
+the OMOP databases as CSV.
 
 ## Why use it instead of the CDISC pilot
 
@@ -105,9 +106,10 @@ CORE reports empty `--DECOD` and related variables as issues. That is expected.
 
 ## Versions, citing and licence
 
-- Version: 1.0.0
+- Version: 1.0.1 (adds the USDM 4.0 protocol files in `strule/usdm/` and
+  `shaun/usdm/`)
 - Repository: https://github.com/tsumoru-data/tsumoru-synthetic-data
-- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.0.0.
+- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.0.1.
   https://github.com/tsumoru-data/tsumoru-synthetic-data. See `CITATION.cff`.
 - Licence: code is under Apache 2.0 (`LICENSE`). Data, documents and images
   are under CC BY 4.0 (`LICENSE-DATA`). See `NOTICE`.
