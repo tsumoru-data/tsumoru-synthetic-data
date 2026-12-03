@@ -41,6 +41,10 @@ the OMOP databases as CSV.
 - Trial data and real-world data that link.
 - Quality is documented: CDISC CORE results and the fidelity fixes are in each
   study's `docs/` folder.
+- Checked against each new CORE release: a monthly GitHub Action
+  (`.github/workflows/core-check.yml`) runs the latest CORE on both studies and
+  opens an issue if any rule's results change. The current counts are in
+  `docs/core_baseline.json`.
 
 ## Things you can do with it
 
