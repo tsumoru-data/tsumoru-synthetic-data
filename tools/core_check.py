@@ -23,6 +23,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 TIMEOUT = 45 * 60  # seconds per CORE run
+# Study-level rules that CORE attaches to whichever dataset it processes last,
+# with that dataset's row count, so the dataset and count change between runs.
+# Counted once per study instead.
+STUDY_LEVEL = {"CORE-002056", "CORE-002084", "CORE-002116", "CORE-002117"}
 STUDIES = {
     "strule": "strule_glioma01_usdm.json",
     "shaun": "shaun_h_usdm.json",
@@ -61,6 +65,9 @@ def summarise(report: Path) -> dict:
     rep = json.loads(report.read_text(encoding="utf-8"))
     issues: dict[str, int] = {}
     for row in rep.get("Issue_Summary", []):
+        if row["core_id"] in STUDY_LEVEL:
+            issues[f"{row['core_id']} (study)"] = 1
+            continue
         where = row.get("dataset") or row.get("entity") or ""
         key = f"{row['core_id']} {where}".strip()
         issues[key] = issues.get(key, 0) + int(row.get("issues", 0))
