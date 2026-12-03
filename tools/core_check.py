@@ -23,9 +23,10 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 TIMEOUT = 45 * 60  # seconds per CORE run
-# Study-level rules that CORE attaches to whichever dataset it processes last,
-# with that dataset's row count, so the dataset and count change between runs.
-# Counted once per study instead.
+# Study-level rules that CORE attaches to whichever dataset the filesystem lists
+# first (os.listdir order), with that dataset's row count, so the dataset and
+# count change between machines. Counted once per study instead.
+# Reported upstream: https://github.com/cdisc-org/cdisc-rules-engine/issues/1920
 STUDY_LEVEL = {"CORE-002056", "CORE-002084", "CORE-002116", "CORE-002117"}
 STUDIES = {
     "strule": "strule_glioma01_usdm.json",
