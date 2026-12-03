@@ -1,0 +1,124 @@
+# Checks the studies against each new CDISC CORE release.
+#
+# Monthly: if CORE has a release newer than the one in docs/core_baseline.json,
+# run it on both studies (SDTMIG 3.4 and USDM 4.0) and compare with the baseline.
+#   - no change: the baseline is moved to the new release
+#   - a change: an issue is opened with the rules that changed, for triage
+# By hand (Actions > CORE check > Run workflow): pick a version, and tick
+# "accept" to write that version's results as the new baseline.
+# The data itself is never changed.
+
+name: CORE check
+
+on:
+  schedule:
+    - cron: "17 6 3 * *"   # 06:17 UTC on the 3rd of each month
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "CORE release tag, e.g. v1.0.1 (blank = latest)"
+        required: false
+        default: ""
+      accept:
+        description: "Write the results as the new baseline"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: core-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Which CORE release
+        id: rel
+        run: |
+          tag="${{ inputs.version }}"
+          if [ -z "$tag" ]; then
+            tag=$(gh api repos/cdisc-org/cdisc-rules-engine/releases/latest --jq .tag_name)
+          fi
+          base=$(python3 -c "import json;print(json.load(open('docs/core_baseline.json')).get('engine_tag') or '')")
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "CORE release: $tag, baseline: $base"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$tag" = "$base" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Already checked against $tag, nothing to do."
+          fi
+          title="CORE $tag: results differ from the baseline"
+          echo "title=$title" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.rel.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Install CORE
+        if: steps.rel.outputs.skip != 'true'
+        run: |
+          git clone --depth 1 --branch "${{ steps.rel.outputs.tag }}" \
+            https://github.com/cdisc-org/cdisc-rules-engine.git "$RUNNER_TEMP/core"
+          cd "$RUNNER_TEMP/core"
+          python -m pip install --upgrade pip
+          # older releases use requirements.txt, newer ones pyproject.toml
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; else pip install .; fi
+
+      - name: Run CORE on both studies
+        if: steps.rel.outputs.skip != 'true'
+        run: |
+          python tools/core_check.py run --core "$RUNNER_TEMP/core" \
+            --out core_out --tag "${{ steps.rel.outputs.tag }}"
+
+      - name: Compare with the baseline
+        id: cmp
+        if: steps.rel.outputs.skip != 'true'
+        run: |
+          set +e
+          python tools/core_check.py compare docs/core_baseline.json core_out/summary.json --md core_out/diff.md
+          rc=$?
+          set -e
+          if [ $rc -eq 0 ]; then echo "changed=false" >> "$GITHUB_OUTPUT"
+          elif [ $rc -eq 10 ]; then echo "changed=true" >> "$GITHUB_OUTPUT"
+          else echo "The comparison failed (exit code $rc)"; exit $rc; fi
+          cat core_out/diff.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the reports
+        if: steps.rel.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-${{ steps.rel.outputs.tag }}
+          path: core_out/
+          retention-days: 90
+
+      - name: Update the baseline
+        if: steps.rel.outputs.skip != 'true' && (inputs.accept || steps.cmp.outputs.changed == 'false')
+        run: |
+          cp core_out/summary.json docs/core_baseline.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/core_baseline.json
+          git diff --cached --quiet || git commit -m "CORE baseline: ${{ steps.rel.outputs.tag }}"
+          git push
+
+      - name: Open an issue for triage
+        if: steps.rel.outputs.skip != 'true' && !inputs.accept && steps.cmp.outputs.changed == 'true'
+        run: |
+          title="${{ steps.rel.outputs.title }}"
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq length)
+          if [ "$open" != "0" ]; then echo "An open issue already covers $title"; exit 0; fi
+          {
+            cat core_out/diff.md
+            echo
+            echo "Full reports: run artifact \`core-${{ steps.rel.outputs.tag }}\` in ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          } > body.md
+          gh issue create --title "$title" --body-file body.md
