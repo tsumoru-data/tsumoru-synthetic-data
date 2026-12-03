@@ -1,5 +1,7 @@
 # tsumoru-synthetic-data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24777497.svg)](https://doi.org/10.5281/zenodo.24777497)
+
 Two complete, fictional clinical studies in CDISC format, with linked synthetic
 real-world data. Built as an alternative to the CDISC pilot study for demos,
 proofs of concept, teaching and tool testing.
@@ -115,7 +117,7 @@ CORE reports empty `--DECOD` and related variables as issues. That is expected.
   `strule/usdm/` and `shaun/usdm/`.
 - Repository: https://github.com/tsumoru-data/tsumoru-synthetic-data
 - Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.0.2.
-  https://github.com/tsumoru-data/tsumoru-synthetic-data. See `CITATION.cff`.
+  Zenodo. https://doi.org/10.5281/zenodo.24777497. See `CITATION.cff`.
 - Licence: code is under Apache 2.0 (`LICENSE`). Data, documents and images
   are under CC BY 4.0 (`LICENSE-DATA`). See `NOTICE`.
 - Planned: an SDTMIG 4.0 version of both studies, with the same patients, after
