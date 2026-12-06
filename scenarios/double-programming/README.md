@@ -81,7 +81,8 @@ pip install pandas pyreadstat
 python scenarios/double-programming/build.py
 ```
 
-The output is the same every time.
+The data is the same every time. The XPT files hold a creation timestamp, so
+their bytes change with each build; the CSV files and answer key do not.
 
 ## Limits
 
