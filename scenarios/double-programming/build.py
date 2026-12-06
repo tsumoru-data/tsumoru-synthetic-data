@@ -168,8 +168,30 @@ def baseline_repeats(study, lb, rng, frac):
     return pd.concat([lb, pd.DataFrame(new)], ignore_index=True)
 
 
-def decimal_unscheduled(study, lb, sv):
-    """Renumber unscheduled visits from 9999 to the previous scheduled visit plus .01, .02 and so on."""
+def decimal_unscheduled(study, lb, sv, dm):
+    """Renumber unscheduled visits from 9999 to the previous scheduled visit plus .01, .02 and so on.
+
+    A few unscheduled lab dates have no SV record in the reference data. An SV
+    record is added for each, so every lab VISITNUM is in SV.
+    """
+    us = sv[sv.VISIT.str.contains("UNSCHED", na=False)]
+    tmpl = us.iloc[0]
+    lbu = lb[lb.VISIT.str.contains("UNSCHED", na=False) & lb.LBDTC.notna()][["USUBJID", "LBDTC", "VISITNUM"]]
+    lbu = lbu.drop_duplicates(["USUBJID", "LBDTC"])
+    have = set(zip(us.USUBJID, us.SVSTDTC))
+    add = []
+    for r in lbu.itertuples():
+        if (r.USUBJID, r.LBDTC) in have:
+            continue
+        v = tmpl.copy()
+        v.USUBJID, v.VISITNUM, v.SVSTDTC, v.SVENDTC = r.USUBJID, r.VISITNUM, r.LBDTC, r.LBDTC
+        for c in ("SVSTDY", "SVENDY"):
+            if c in v.index:
+                v[c] = study_day(r.LBDTC, dm.at[r.USUBJID, "RFSTDTC"])
+        add.append(v)
+        log(study, "sv", r.USUBJID, "", "(new record)", "", f"UNSCHEDULED on {r.LBDTC}",
+            "decimal unscheduled visit number", "lab-only unscheduled visit had no SV record in the reference data")
+    sv = pd.concat([sv, pd.DataFrame(add)], ignore_index=True)
     sched = sv[~sv.VISIT.str.contains("UNSCHED", na=False) & sv.SVSTDTC.notna()]
     for dname, df, dvar in (("lb", lb, "LBDTC"), ("sv", sv, "SVSTDTC")):
         rows = df[df.VISIT.str.contains("UNSCHED", na=False) & df[dvar].notna()]
@@ -187,6 +209,7 @@ def decimal_unscheduled(study, lb, sv):
                         log(study, dname, s, seq, "VISITNUM", df.at[i, "VISITNUM"], vn, "decimal unscheduled visit number",
                             f"visit on {d}" + (f"; all {len(grp)} lab records on this date" if dname == "lb" else ""))
                     df.at[i, "VISITNUM"] = vn
+    return sv
 
 
 def new_unscheduled_visits(study, lb, sv, rng, dm, n):
@@ -224,7 +247,7 @@ def new_unscheduled_visits(study, lb, sv, rng, dm, n):
         for c in ("SVSTDY", "SVENDY"):
             if c in v.index:
                 v[c] = study_day(d, rfst)
-        for c in ("VISITDY", "SVPRESP"):
+        for c in ("VISITDY", "SVPRESP", "SVOCCUR"):
             if c in v.index:
                 v[c] = ""
         newsv.append(v)
@@ -323,7 +346,7 @@ def main():
         d["lb"] = baseline_repeats(study, d["lb"], rng, 0.05)
         out_of_window(study, d["lb"], rng, dm, 0.02)
         if study == "strule":
-            decimal_unscheduled(study, d["lb"], d["sv"])
+            d["sv"] = decimal_unscheduled(study, d["lb"], d["sv"], dm)
             below_lloq(study, d["lb"], "BILI", 3)
         else:
             d["lb"], d["sv"] = new_unscheduled_visits(study, d["lb"], d["sv"], rng, dm, 6)

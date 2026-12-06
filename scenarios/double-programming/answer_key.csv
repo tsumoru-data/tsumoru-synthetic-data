@@ -870,6 +870,11 @@ strule,LB,AX4471-055-1018,,LBDTC,2025-07-20,2025-08-04,lab date outside visit wi
 strule,LB,AX4471-057-1001,,LBDTC,2024-08-27,2024-09-04,lab date outside visit window,all 12 lab records at END OF TREATMENT moved 8 days later; VISIT unchanged
 strule,LB,AX4471-059-1003,,LBDTC,2024-10-02,2024-10-11,lab date outside visit window,all 12 lab records at CYCLE 2 DAY 1 moved 9 days later; VISIT unchanged
 strule,LB,AX4471-059-1009,,LBDTC,2025-05-03,2025-05-18,lab date outside visit window,all 12 lab records at CYCLE 5 DAY 1 moved 15 days later; VISIT unchanged
+strule,SV,AX4471-015-1006,,(new record),,UNSCHEDULED on 2025-01-20,decimal unscheduled visit number,lab-only unscheduled visit had no SV record in the reference data
+strule,SV,AX4471-024-1007,,(new record),,UNSCHEDULED on 2024-12-24,decimal unscheduled visit number,lab-only unscheduled visit had no SV record in the reference data
+strule,SV,AX4471-029-1002,,(new record),,UNSCHEDULED on 2025-02-20,decimal unscheduled visit number,lab-only unscheduled visit had no SV record in the reference data
+strule,SV,AX4471-036-1001,,(new record),,UNSCHEDULED on 2025-01-09,decimal unscheduled visit number,lab-only unscheduled visit had no SV record in the reference data
+strule,SV,AX4471-055-1004,,(new record),,UNSCHEDULED on 2025-06-05,decimal unscheduled visit number,lab-only unscheduled visit had no SV record in the reference data
 strule,LB,AX4471-004-1011,25,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-02-20; all 12 lab records on this date
 strule,LB,AX4471-007-1003,61,VISITNUM,9999,8000.01,decimal unscheduled visit number,visit on 2023-10-06; all 12 lab records on this date
 strule,LB,AX4471-011-1005,25,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2024-07-05; all 12 lab records on this date
@@ -930,14 +935,18 @@ strule,SV,AX4471-014-1001,,VISITNUM,9999,110.01,decimal unscheduled visit number
 strule,SV,AX4471-015-1003,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-07-16
 strule,SV,AX4471-015-1005,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2023-09-10
 strule,SV,AX4471-015-1006,,VISITNUM,9999,150.01,decimal unscheduled visit number,visit on 2024-05-02
+strule,SV,AX4471-015-1006,,VISITNUM,9999,8000.01,decimal unscheduled visit number,visit on 2025-01-20
 strule,SV,AX4471-019-1004,,VISITNUM,9999,2001.01,decimal unscheduled visit number,visit on 2024-09-11
 strule,SV,AX4471-020-1003,,VISITNUM,9999,8000.01,decimal unscheduled visit number,visit on 2024-11-25
 strule,SV,AX4471-022-1006,,VISITNUM,9999,2001.01,decimal unscheduled visit number,visit on 2024-04-18
 strule,SV,AX4471-024-1004,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-06-14
 strule,SV,AX4471-024-1007,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2024-11-14
+strule,SV,AX4471-024-1007,,VISITNUM,9999,120.01,decimal unscheduled visit number,visit on 2024-12-24
 strule,SV,AX4471-029-1002,,VISITNUM,9999,170.01,decimal unscheduled visit number,visit on 2025-02-08
+strule,SV,AX4471-029-1002,,VISITNUM,9999,170.02,decimal unscheduled visit number,visit on 2025-02-20
 strule,SV,AX4471-035-1002,,VISITNUM,9999,120.01,decimal unscheduled visit number,visit on 2024-11-30
 strule,SV,AX4471-036-1001,,VISITNUM,9999,160.01,decimal unscheduled visit number,visit on 2025-01-08
+strule,SV,AX4471-036-1001,,VISITNUM,9999,160.02,decimal unscheduled visit number,visit on 2025-01-09
 strule,SV,AX4471-036-1002,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-07-30
 strule,SV,AX4471-036-1005,,VISITNUM,9999,170.01,decimal unscheduled visit number,visit on 2025-04-13
 strule,SV,AX4471-037-1018,,VISITNUM,9999,120.01,decimal unscheduled visit number,visit on 2024-02-04
@@ -958,6 +967,7 @@ strule,SV,AX4471-052-1003,,VISITNUM,9999,115.01,decimal unscheduled visit number
 strule,SV,AX4471-054-1001,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-08-11
 strule,SV,AX4471-054-1007,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-06-05
 strule,SV,AX4471-055-1004,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2025-03-08
+strule,SV,AX4471-055-1004,,VISITNUM,9999,130.01,decimal unscheduled visit number,visit on 2025-06-05
 strule,SV,AX4471-055-1005,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2024-11-22
 strule,SV,AX4471-055-1006,,VISITNUM,9999,120.01,decimal unscheduled visit number,visit on 2024-12-16
 strule,SV,AX4471-055-1008,,VISITNUM,9999,110.01,decimal unscheduled visit number,visit on 2024-09-12

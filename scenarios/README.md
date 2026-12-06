@@ -21,7 +21,8 @@ Each scenario folder has:
   variable, original value, new value, pattern, note)
 - `strule/` and `shaun/`: the changed domains, as CSV and XPT
 
-Scenario data has no define.xml, Dataset-JSON or CORE results. Use the
-reference define.xml for variable definitions.
+Scenario data has no define.xml or Dataset-JSON of its own. Use the reference
+define.xml for variable definitions. Each scenario README says how its CORE
+results differ from the reference data.
 
 Ideas for new patterns or scenarios are welcome as GitHub issues.
