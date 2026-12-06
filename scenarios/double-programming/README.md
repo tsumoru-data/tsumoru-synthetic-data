@@ -65,7 +65,7 @@ change:
 
 | Rule | STRULE | SHAUN-H | Why |
 |---|---|---|---|
-| CORE-000544 (SVSEQ unique per subject) | 5,848 to 5,853 | 423 to 429 | SV has no SVSEQ in either study, so every SV record is reported; the new unscheduled visits add to the count |
+| CORE-000544 (SVSEQ unique per subject) | 5,848 to 5,853 | 423 to 429 | SVSEQ is not part of SV in SDTMIG 3.4, so CORE reports every SV record (a known engine artefact, see each study's `docs/core_rounds.csv`); the new unscheduled visits add to the count |
 | CORE-000717 (AESTDTC after last DSSTDTC) | 67 to 64 | 149 to 147 | Partial AE start dates can no longer be compared with the disposition date |
 
 The patterns are valid SDTM, so they raise no new CORE findings of their own.
