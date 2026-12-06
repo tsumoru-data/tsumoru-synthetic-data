@@ -56,6 +56,15 @@ the OMOP databases as CSV.
 - AI agent and assistant proofs of concept, without touching real study data
 - External control arm and registry analyses on OMOP data
 
+## Scenarios
+
+`scenarios/` holds variants of the data built for a specific purpose, kept
+separate from the clean reference packages. The first is
+[`scenarios/double-programming/`](scenarios/double-programming/): SDTM with
+partial dates, retests, repeat readings, unscheduled visits and similar
+patterns, plus an answer key of every change. See
+[`scenarios/README.md`](scenarios/README.md).
+
 ## Viewing the data
 
 The Dataset-JSON files are version 1.1, one dataset per file.
