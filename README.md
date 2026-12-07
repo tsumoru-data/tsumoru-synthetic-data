@@ -121,11 +121,13 @@ CORE reports empty `--DECOD` and related variables as issues. That is expected.
 
 ## Versions, citing and licence
 
-- Version: 1.0.2 (adds a monthly CDISC CORE check and Zenodo metadata; no
-  changes to the data). 1.0.1 added the USDM 4.0 protocol files in
+- Version: 1.1.0 (adds `scenarios/double-programming/`, an altered copy of
+  the data for practising double programming, with an answer key; no
+  changes to the reference data). 1.0.2 added a monthly CDISC CORE check
+  and Zenodo metadata. 1.0.1 added the USDM 4.0 protocol files in
   `strule/usdm/` and `shaun/usdm/`.
 - Repository: https://github.com/tsumoru-data/tsumoru-synthetic-data
-- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.0.2.
+- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.1.0.
   Zenodo. https://doi.org/10.5281/zenodo.24777497. See `CITATION.cff`.
 - Licence: code is under Apache 2.0 (`LICENSE`). Data, documents and images
   are under CC BY 4.0 (`LICENSE-DATA`). See `NOTICE`.
