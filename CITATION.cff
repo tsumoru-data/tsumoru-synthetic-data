@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
 title: "tsumoru-synthetic-data: synthetic CDISC studies and linked real-world data"
-version: 1.0.2
-date-released: 2026-12-03
+version: 1.1.0
+date-released: 2026-12-07
 authors:
   - family-names: "Mc Cawille"
     given-names: "Stephen"
