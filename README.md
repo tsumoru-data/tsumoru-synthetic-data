@@ -24,13 +24,17 @@ Real-world data (OMOP CDM 5.4), linked to the studies:
 - `linked_hes`: linked hospital records with small-cell suppression examples
 - `mps_track`: MPS II natural history registry
 
-Formats: SAS transport (XPT v5), Dataset-JSON v1.1 and CSV, so the data open
-directly in SAS, R and Python. An R data package (`tsumorudata`) with every
-dataset as a ready-made object is planned.
+Formats: SAS transport (XPT v5), Dataset-JSON v1.1, CSV, Parquet and RDS, so
+the data open directly in SAS, R and Python. Parquet and RDS are made from the
+XPT files and hold the same values, with variable and dataset labels kept
+(see `tools/convert_parquet.py` and `tools/convert_rds.R`). To make SAS
+datasets (.sas7bdat), run `tools/xpt_to_sas7bdat.sas` on an `xpt/` folder.
+An R data package (`tsumorudata`) with every dataset as a ready-made object is
+planned.
 
 Layout: `strule/` and `shaun/` each hold `sdtm/`, `adam/` (with `xpt/`, `json/`,
-`csv/` and `define.xml`), `usdm/` (the protocol design as CDISC USDM 4.0 JSON),
-`submission/` (eCTD-style package with the documents) and `docs/`. `rwd/` holds
+`csv/`, `parquet/`, `rds/` and `define.xml`), `usdm/` (the protocol design as
+CDISC USDM 4.0 JSON), `submission/` (eCTD-style package with the documents) and `docs/`. `rwd/` holds
 the OMOP databases as CSV.
 
 ## Why use it instead of the CDISC pilot
@@ -72,12 +76,16 @@ The Dataset-JSON files are version 1.1, one dataset per file.
 | Tool | Format | How |
 |---|---|---|
 | R, `haven` | XPT | `haven::read_xpt("strule/sdtm/xpt/dm.xpt")` |
+| R | RDS | `readRDS("strule/sdtm/rds/dm.rds")` (a tibble with labels) |
+| R, `arrow` | Parquet | `arrow::read_parquet("strule/sdtm/parquet/dm.parquet")` |
 | R, `datasetjson` | Dataset-JSON | `datasetjson::read_dataset_json("strule/sdtm/json/dm.json")` |
 | R, `dataviewR` | any data frame | `dataviewR::dataviewer(dm)` opens an interactive viewer with filters |
 | Python, `pandas` | CSV | `pandas.read_csv("strule/sdtm/csv/dm.csv")` |
 | Python, `pyreadstat` | XPT | `pyreadstat.read_xport("strule/sdtm/xpt/dm.xpt")` |
+| Python, `pandas` or `polars` | Parquet | `pandas.read_parquet("strule/sdtm/parquet/dm.parquet")` |
+| DuckDB | Parquet | `SELECT * FROM 'strule/sdtm/parquet/dm.parquet'` |
 | [Cliniva Dataset Viewer](https://cdv.cliniva.ie/) | Dataset-JSON | open a folder of Dataset-JSON files |
-| SAS | XPT | `libname x xport "dm.xpt";` |
+| SAS | XPT | `libname x xport "dm.xpt";`, or `tools/xpt_to_sas7bdat.sas` for a whole folder |
 
 In a folder-based viewer, open one domain folder at a time (for example
 `strule/sdtm/json`), not the top of the repository. Each study has its own
@@ -121,13 +129,14 @@ CORE reports empty `--DECOD` and related variables as issues. That is expected.
 
 ## Versions, citing and licence
 
-- Version: 1.1.0 (adds `scenarios/double-programming/`, an altered copy of
-  the data for practising double programming, with an answer key; no
-  changes to the reference data). 1.0.2 added a monthly CDISC CORE check
-  and Zenodo metadata. 1.0.1 added the USDM 4.0 protocol files in
+- Version: 1.2.0 (adds Parquet and RDS copies of every XPT dataset and a
+  SAS program to make .sas7bdat files; no changes to the data). 1.1.0 added
+  `scenarios/double-programming/`, an altered copy of the data for
+  practising double programming, with an answer key. 1.0.2 added a monthly
+  CDISC CORE check and Zenodo metadata. 1.0.1 added the USDM 4.0 protocol files in
   `strule/usdm/` and `shaun/usdm/`.
 - Repository: https://github.com/tsumoru-data/tsumoru-synthetic-data
-- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.1.0.
+- Cite as: Mc Cawille, S. (2026). tsumoru-synthetic-data, version 1.2.0.
   Zenodo. https://doi.org/10.5281/zenodo.24777497. See `CITATION.cff`.
 - Licence: code is under Apache 2.0 (`LICENSE`). Data, documents and images
   are under CC BY 4.0 (`LICENSE-DATA`). See `NOTICE`.
