@@ -12,8 +12,8 @@ Built from the reference SDTM by `build.py` (fixed seed). The reference data in
 
 | Folder | Domains |
 |---|---|
-| `strule/sdtm/csv`, `strule/sdtm/xpt` | AE, CM, LB, VS, SV |
-| `shaun/sdtm/csv`, `shaun/sdtm/xpt` | AE, CM, LB, VS, SV |
+| `strule/sdtm/csv`, `xpt`, `parquet`, `rds` | AE, CM, LB, VS, SV |
+| `shaun/sdtm/csv`, `xpt`, `parquet`, `rds` | AE, CM, LB, VS, SV |
 | `answer_key.csv` | Every change made |
 
 Only these five domains are changed. Take every other domain (DM, EX, DS and
@@ -83,6 +83,9 @@ python scenarios/double-programming/build.py
 
 The data is the same every time. The XPT files hold a creation timestamp, so
 their bytes change with each build; the CSV files and answer key do not.
+`build.py` writes CSV and XPT only. To refresh the Parquet and RDS copies,
+run `python tools/convert_parquet.py` and `Rscript tools/convert_rds.R` from
+the repository root afterwards.
 
 ## Limits
 
