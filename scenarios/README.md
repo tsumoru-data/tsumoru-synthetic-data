@@ -19,7 +19,7 @@ Each scenario folder has:
 - `build.py`: the script that makes it from the reference data, with a fixed seed
 - `answer_key.csv`: every change (study, domain, subject, sequence number,
   variable, original value, new value, pattern, note)
-- `strule/` and `shaun/`: the changed domains, as CSV and XPT
+- `strule/` and `shaun/`: the changed domains, as CSV, XPT, Parquet and RDS
 
 Scenario data has no define.xml or Dataset-JSON of its own. Use the reference
 define.xml for variable definitions. Each scenario README says how its CORE
