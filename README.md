@@ -117,6 +117,28 @@ instead.
 
 CORE reports empty `--DECOD` and related variables as issues. That is expected.
 
+## Checking the data
+
+`tools/qc_adam.R` checks the ADaM datasets of both studies:
+
+```
+install.packages(c("haven", "jsonlite", "arrow"))
+Rscript tools/qc_adam.R                # both studies
+Rscript tools/qc_adam.R strule         # one study
+Rscript tools/qc_adam.R --data-only    # skip the format comparison
+```
+
+It first compares every dataset across the five formats, value by value,
+against the RDS copy. It then runs cross-dataset checks: every subject is in
+ADSL with the same treatment, dates are in order and before the data cutoff,
+derived values add up (AVAL, CHG, PCHG, BASE, study days), and flags agree with
+the values they describe. It also checks things specific to each study, such as
+OS against ADSL deaths in STRULE and conditioning dates in SHAUN-H. It prints a
+table of checks and exits with status 1 if any check has a finding.
+
+When you read the CSV files, read columns as text if you need codes exactly as
+stored: R's `read.csv` turns a `SITEID` of `001` into the number `1`.
+
 ## Limits
 
 - Internally consistent and CORE-checked, but not validated against real trial
