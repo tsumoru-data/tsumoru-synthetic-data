@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "console": {
+      "type": "stdio",
+      "command": "mcp-console",
+      "args": [
+        "serve",
+        "-c",
+        "languages=[r]",
+        "-c",
+        "sandbox.profile=workspace"
+      ]
+    }
+  }
+}
