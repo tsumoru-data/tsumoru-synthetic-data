@@ -38,3 +38,7 @@ by CDISC.
 The real-world databases follow the OMOP Common Data Model 5.4 (OHDSI). The
 vocabulary used is a local one made for this project; no licensed vocabulary
 content is included.
+
+The lettering in docs/assets/tsumoru-icon.png and tsumoru-icon.svg is drawn
+with the Zen Kurenaido typeface, Copyright 2021 The Zen Kurenaido Project
+Authors, used under the SIL Open Font License, Version 1.1.
