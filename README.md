@@ -149,6 +149,19 @@ stored: R's `read.csv` turns a `SITEID` of `001` into the number `1`.
   `docs/changes_2026-11-04_fidelity.md`.
 - The fidelity scorer used is a draft vendor method, not a validated standard.
 
+## The name and the icon
+
+<img src="docs/assets/tsumoru-icon.png" alt="The tsumoru icon: the kanji for piling up above stone steps rising to a mountain temple" width="140" align="right">
+
+*Tsumoru* (積もる) is Japanese for "to pile up". It comes from the proverb
+塵も積もれば山となる, *chiri mo tsumoreba yama to naru*: even dust, piled up,
+becomes a mountain. Small things that mean little alone add up to something
+large.
+
+The icon shows the kanji 積 above the stone steps of Yamadera, a mountain
+temple in northern Japan reached by about a thousand steps. Each step is
+small. Together they reach the top.
+
 ## Versions, citing and licence
 
 - Version: 1.2.0 (adds Parquet and RDS copies of every XPT dataset and a
