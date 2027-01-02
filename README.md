@@ -159,8 +159,7 @@ becomes a mountain. Small things that mean little alone add up to something
 large.
 
 The icon shows the kanji 積 above the stone steps of Yamadera, a mountain
-temple in northern Japan reached by about a thousand steps. Each step is
-small. Together they reach the top.
+temple in northern Japan reached by about a thousand steps.
 
 ## Versions, citing and licence
 
